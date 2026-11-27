@@ -15,7 +15,7 @@ fbq('init', '1835269437687172');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript =1"
+src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1 "
 /></noscript>
 <!-- End Meta Pixel Code -->
 <meta charset="utf-8">
@@ -262,6 +262,9 @@ form.addEventListener("submit", function(e){
   var btn = $("go"); $("fail").style.display = "none"; btn.disabled = true;
   var d = {name:$("name").value.trim(), phone:ph.value, address:$("addr").value.trim(), qty:q, subtotal:PRICE*q, delivery:DELIVERY, total:PRICE*q+DELIVERY, payment:"Cash on delivery"};
   send(d).then(function(no){
+    if (typeof fbq === "function") {
+  fbq('track', 'Lead');
+}
     $("onum").textContent = no;
     $("sum").textContent = "নাম / Name: "+d.name+"\nমোবাইল / Phone: "+d.phone+"\nঠিকানা / Address: "+d.address+"\nসংখ্যা / Quantity: "+d.qty+"\nডেলিভারি / Delivery: "+d.delivery+" Tk\nমোট / Total: "+d.total+" Tk";
     form.style.display = "none";
