@@ -1,276 +1,603 @@
+
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1835269437687172');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1 "
-/></noscript>
-<!-- End Meta Pixel Code -->
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lagbei – এমব্রয়ডারি বেডশিট | Embroidered Bedsheet</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Fraunces:wght@800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#0f4c3a;--ink2:#17694f;--paper:#fffbf5;--text:#1f2933;--muted:#52606d;
-  --thread:#ffb020;--rose:#d6336c;--leaf:#0f7a55;--safe:#0f7a55;--line:#eadfce;--card:#fff;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--paper:#0e1a16;--text:#eef5f1;--muted:#a8b9b1;--safe:#5fe0b0;--line:#27403a;--card:#14241f;--ink:#08241b;--ink2:#0f4535;}
-}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--text);font:600 20px/1.6 "Hind Siliguri",system-ui,sans-serif;padding-bottom:84px}
-.wrap{max-width:640px;margin:0 auto;padding:0 18px}
-.en{display:block;font-size:.78em;font-weight:500;color:var(--muted);line-height:1.3}
-.hero .en{color:#cfe8dd}
-:focus-visible{outline:3px solid var(--thread);outline-offset:3px}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-.hero{background:var(--ink);color:#fff;text-align:center;padding:14px 0 70px;background-image:radial-gradient(circle at 50% 0,var(--ink2),transparent 65%)}
-.logo{font:800 30px Fraunces,serif;color:#fff}.logo span{color:var(--thread)}
-.pill{display:inline-block;margin:10px 0 18px;background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 18px;font-weight:700;font-size:19px;line-height:1.3}
-.pill .en{color:#d3eadf}.safe{text-align:center;color:var(--safe);font-weight:700;font-size:19px;margin:14px 0 0;line-height:1.3}.sum{background:var(--paper);border-radius:14px;padding:12px 14px;font-size:18px;text-align:left;white-space:pre-line;margin:12px 0}
-h1{margin:0;font-size:clamp(32px,8vw,46px);line-height:1.25;font-weight:700}
-h1 .en{font-size:.45em;margin-top:6px}
-.sheet{width:100%;max-width:460px;height:auto;display:block;margin:18px auto 10px;border-radius:20px;border:3px solid rgba(255,255,255,.28);box-shadow:0 10px 30px rgba(0,0,0,.35)}.ordno{margin:10px 0 0;font-size:19px;line-height:1.3}.ordno b{display:block;font:800 36px Fraunces,serif;letter-spacing:1px;color:var(--safe)}
-.price{font-size:46px;font-weight:700;color:var(--thread);line-height:1.2}
-.price .en{font-size:.36em}
-.btn{display:block;width:100%;max-width:420px;margin:16px auto 0;border:0;border-radius:18px;padding:16px 20px;font:700 26px/1.3 "Hind Siliguri",sans-serif;color:#2a1b00;background:var(--thread);box-shadow:0 5px 0 #b97a00;text-align:center;text-decoration:none;cursor:pointer}
-.btn .en{color:inherit;opacity:.75;font-size:.58em}
-.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b97a00}
-.green{background:var(--leaf);color:#fff;box-shadow:0 5px 0 #145a4c}
-.green:active{box-shadow:0 1px 0 #145a4c}
-.wa{background:#1fa855;color:#fff;box-shadow:0 5px 0 #14733a}
-.sms{background:var(--ink2);color:#fff;box-shadow:0 5px 0 #0c1538}
-.call{background:var(--card);color:var(--text);border:2px solid var(--line);box-shadow:none}
+  <title>Lagbei | Bedsheet</title>
 
-.facts{display:grid;gap:12px;margin:-36px 0 0;position:relative}
-.fact{display:flex;gap:16px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 18px;font-size:22px;font-weight:700;line-height:1.3}
-.fact i{font-style:normal;font-size:38px}
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
 
-h2{font-size:30px;line-height:1.3;margin:48px 0 14px;text-align:center}
-h2 .en{font-size:.55em}
-.steps{display:flex;gap:10px}
-.step{flex:1;text-align:center;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px 6px;font-size:17px;line-height:1.3}
-.step i{display:grid;place-items:center;margin:0 auto 6px;width:40px;height:40px;border-radius:50%;background:var(--rose);color:#fff;font:700 22px "Hind Siliguri";font-style:normal}
+    fbq('init', '1835269437687172');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"
+      alt="">
+  </noscript>
+  <!-- End Meta Pixel -->
 
-.order{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:20px}
-label{display:block;font-weight:700;font-size:21px;margin:16px 0 6px;line-height:1.3}
-input,textarea{width:100%;font:600 22px "Hind Siliguri",sans-serif;padding:16px;border:2px solid var(--line);border-radius:14px;background:var(--paper);color:var(--text)}
-input:focus,textarea:focus{border-color:var(--leaf);outline:none;box-shadow:0 0 0 4px rgba(31,138,118,.25)}
-textarea{min-height:92px}
-.err{display:none;color:#c0233f;font-size:17px;font-weight:700;margin:4px 0 0;line-height:1.3}
-.bad input:invalid~.err,.bad textarea:invalid~.err{display:block}
-.bad input:invalid,.bad textarea:invalid{border-color:#c0233f}
-.qty{display:flex;align-items:center;gap:14px}
-.qty button{width:60px;height:60px;border-radius:14px;border:2px solid var(--ink);background:var(--card);color:var(--text);font:700 32px "Hind Siliguri";cursor:pointer}
-.qty output{font:700 32px "Hind Siliguri";min-width:44px;text-align:center}
-.total{display:flex;justify-content:space-between;align-items:center;margin:22px 0 6px;padding:14px 16px;border-radius:14px;background:rgba(242,168,29,.2);font-size:21px;font-weight:700;line-height:1.3}
-.total b{font-size:32px}
-.note{font-size:17px;color:var(--muted);margin:0 0 6px;line-height:1.4}
-.done{display:none;text-align:center;border:3px solid var(--leaf);border-radius:24px;background:var(--card);padding:22px}
-.done h3{margin:0 0 6px;font-size:32px}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:var(--paper);border-top:2px solid var(--line);transition:transform .2s}
-.sticky .btn{margin:0 auto;padding:10px 16px}
-.sticky.off{transform:translateY(110%)}
-footer{margin-top:48px;padding:24px 0;text-align:center;background:var(--ink);color:#c3c9e6;font-size:17px}
-footer b{font:800 24px Fraunces,serif;color:#fff}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.stitch{fill:none;stroke-linecap:round;stroke-width:3.2;stroke-dasharray:9 7}
-.draw{animation:draw 2.4s ease-out both}
-@keyframes draw{from{stroke-dashoffset:400;opacity:0}to{stroke-dashoffset:0;opacity:1}}
-.sheet.photo{max-width:100%;border-radius:18px;border:3px solid rgba(255,255,255,.3);margin:16px auto 6px}
-.onum{background:var(--thread);color:#2a1b00;border-radius:16px;padding:12px 16px;margin:14px 0;font-weight:700;font-size:20px;line-height:1.3}
-.onum .en{color:#5a3d00}.onum b{display:block;font-size:42px;letter-spacing:1px;line-height:1.2}
-.failmsg{display:none;text-align:center;color:#c0233f;font-weight:700;font-size:18px;line-height:1.4;margin:12px 0 0}
-.demo{background:#fff3cd;color:#5c4400;text-align:center;font-size:16px;padding:8px 12px;line-height:1.3;font-weight:600}
-.btn[disabled]{opacity:.6;pointer-events:none}
-.deal{margin-top:8px}
-.tag{display:inline-block;background:var(--rose);color:#fff;border-radius:99px;padding:6px 18px;font-weight:700;font-size:20px;line-height:1.3}
-.tag .en{color:#ffe3ec}
-.price s{font-size:.55em;color:#cfe8dd;font-weight:600;margin-right:14px;text-decoration-thickness:2px}
-.inc{font-size:20px;font-weight:600;line-height:1.4}
-.set{display:flex;gap:12px}
-.tile{flex:1;text-align:center;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 8px;font-size:21px;font-weight:700;line-height:1.3}
-.tile b{display:block;font-size:56px;line-height:1.1;color:var(--safe)}
-.size{text-align:center;font-size:22px;font-weight:700;margin:14px 0 0;line-height:1.3}
-.close,.vid{display:block;width:100%;max-width:420px;margin:0 auto;border-radius:18px;border:2px solid var(--line)}
-.vid{max-width:340px;margin-top:16px;background:#000}
-.cap{text-align:center;font-weight:700;margin:8px 0 0;line-height:1.3}
-main>.btn{margin-top:20px}
-.bill{margin:18px 0 0;border:2px solid var(--line);border-radius:14px;overflow:hidden}.bill>div{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-weight:600;font-size:20px;line-height:1.3}.bill>div+div{border-top:2px solid var(--line)}.bill+.total{margin-top:10px}
-.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.chips>span{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 16px;font-weight:700;font-size:21px;line-height:1.3;text-align:center}
-</style>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #202820;
+      font-family: "Hind Siliguri", sans-serif;
+      font-size: 19px;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header {
+      text-align: center;
+      padding: 22px 0 10px;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #174b39;
+    }
+
+    .product-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 18px auto 0;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 20px 0 10px;
+      text-align: center;
+    }
+
+    .product-info h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.35;
+      font-weight: 700;
+    }
+
+    .details {
+      margin: 0;
+      color: #555e58;
+      font-size: 18px;
+    }
+
+    .price {
+      margin: 14px 0 4px;
+      font-size: 32px;
+      font-weight: 700;
+      color: #174b39;
+    }
+
+    .delivery-note {
+      margin: 0;
+      color: #555e58;
+      font-size: 16px;
+    }
+
+    .order-section {
+      margin: 24px 0 35px;
+      padding: 22px 18px;
+      border: 1px solid #e2e8e3;
+      border-radius: 14px;
+      background: #fbfcfb;
+    }
+
+    .order-section h2 {
+      margin: 0 0 16px;
+      font-size: 25px;
+      text-align: center;
+      color: #174b39;
+    }
+
+    label {
+      display: block;
+      margin: 16px 0 6px;
+      font-size: 19px;
+      font-weight: 600;
+    }
+
+    input,
+    textarea {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #cbd5ce;
+      border-radius: 9px;
+      background: #ffffff;
+      color: #202820;
+      font: inherit;
+      font-size: 18px;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: 2px solid #174b39;
+      border-color: #174b39;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .quantity {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      margin: 12px 0 20px;
+    }
+
+    .quantity button {
+      width: 52px;
+      height: 52px;
+      border: 1px solid #174b39;
+      border-radius: 9px;
+      background: #ffffff;
+      color: #174b39;
+      font-size: 30px;
+      cursor: pointer;
+    }
+
+    .quantity output {
+      min-width: 35px;
+      text-align: center;
+      font-size: 26px;
+      font-weight: 700;
+    }
+
+    .bill {
+      margin-top: 20px;
+      padding: 14px;
+      border-radius: 9px;
+      background: #eef4ef;
+    }
+
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 5px 0;
+      font-size: 18px;
+    }
+
+    .bill-total {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 10px;
+      padding-top: 12px;
+      border-top: 1px solid #cbd8ce;
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    .submit-button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 15px;
+      border: 0;
+      border-radius: 9px;
+      background: #174b39;
+      color: #ffffff;
+      font: inherit;
+      font-size: 22px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .submit-button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .error {
+      display: none;
+      margin: 12px 0 0;
+      color: #b42318;
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .success {
+      display: none;
+      margin: 24px 0 35px;
+      padding: 22px 16px;
+      border: 1px solid #b8d9c3;
+      border-radius: 12px;
+      background: #f0f8f2;
+      text-align: center;
+    }
+
+    .success h2 {
+      margin: 0 0 10px;
+      color: #174b39;
+      font-size: 25px;
+    }
+
+    .success p {
+      margin: 8px 0;
+    }
+
+    .order-number {
+      font-size: 25px;
+      font-weight: 700;
+      color: #174b39;
+    }
+
+    footer {
+      padding: 18px;
+      background: #174b39;
+      color: #ffffff;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    @media (max-width: 380px) {
+      body {
+        font-size: 17px;
+      }
+
+      .product-info h1 {
+        font-size: 25px;
+      }
+
+      .order-section {
+        padding: 18px 14px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header class="hero">
-  <div class="wrap">
-    <div class="logo">Lag<span>bei</span></div>
-        
+  <header>
+    <div class="container">
+      <div class="logo">Lagbei</div>
 
-    <div class="deal">
-      <span class="tag">ডিসকাউন্ট সেল – <span id="save"></span> ছাড়!<span class="en">Discount sale – you save <span id="saveEn"></span></span></span>
-      <div class="price"><s id="oldTop"></s><span id="priceTop"></span></div>
-      <div class="inc">২টি বালিশের কভারসহ – সাইজ ৮.৫ × ৭.৫ ফুট<span class="en">With 2 pillow covers – size 8.5 × 7.5 ft</span></div>
+      <!-- Upload your product photo as product.jpg -->
+      <img
+        class="product-image"
+        src="product.jpg"
+        alt="Lagbei embroidered bedsheet"
+      >
     </div>
-    <a class="btn" href="#order">অর্ডার করুন<span class="en">Order now</span></a>
-  </div>
-</header>
+  </header>
 
-<main class="wrap">
-  <div class="facts">
-    <div class="fact"><i>💵</i><div>পণ্য হাতে পেয়ে টাকা দিন<span class="en">Pay when you receive</span></div></div>
-    <div class="fact"><i>🧵</i><div>আসল সুতার কাজ<span class="en">Real thread embroidery</span></div></div>
-    <div class="fact"><i>🚚</i><div>বাসায় পৌঁছে দেব – ডেলিভারি চার্জ <span id="delA"></span><span class="en">Home delivery – charge <span id="delB"></span></span></div></div>
-  </div>
+  <main class="container">
 
-  <h2>এক সেটে যা পাবেন<span class="en">What is in one set</span></h2>
-  <div class="set">
-    <div class="tile"><b>১</b>টি বেডশিট<span class="en">Bedsheet</span></div>
-    <div class="tile"><b>২</b>টি বালিশের কভার<span class="en">Pillow covers</span></div>
-  </div>
-  <p class="size">📏 সাইজ: ৮.৫ ফুট × ৭.৫ ফুট<span class="en">Size: 8.5 ft × 7.5 ft</span></p>
+    <section class="product-info">
+      <h1>এমব্রয়ডারি বেডশিট সেট</h1>
 
-  <h2>যেকোনো উপলক্ষে সেরা<span class="en">Perfect for every occasion</span></h2>
-  <div class="chips">
-    <span>💍 বিয়েবাড়ি<span class="en">Biye bari</span></span>
-    <span>🎉 অনুষ্ঠান<span class="en">Events</span></span>
-    <span>🍛 দাওয়াত<span class="en">Dawat</span></span>
-    <span>🏠 ঘরোয়া আয়োজন<span class="en">Home occasions</span></span>
-    <span>🎁 উপহার<span class="en">Gifts</span></span>
-  </div>
+      <p class="details">
+        ১টি বেডশিট + ২টি বালিশের কভার
+      </p>
 
-   <a class="btn" href="#order">অর্ডার করুন<span class="en">Order now</span></a>
+      <p class="details">
+        সাইজ: ৮.৫ ফুট × ৭.৫ ফুট
+      </p>
 
-  <h2 id="orderTitle">কীভাবে অর্ডার করবেন<span class="en">How to order</span></h2>
-  <div class="steps">
-    <div class="step"><i>১</i>ফর্ম পূরণ করুন<span class="en">Fill the form</span></div>
-    <div class="step"><i>২</i>অর্ডার পাঠান<span class="en">Send order</span></div>
-    <div class="step"><i>৩</i>হাতে পেয়ে টাকা দিন<span class="en">Pay on delivery</span></div>
-  </div>
+      <div class="price">৳১,৮০০</div>
 
-  <h2 id="order">আপনার অর্ডার<span class="en">Your order</span></h2>
+      <p class="delivery-note">
+        ডেলিভারি চার্জ: ৳৮০
+      </p>
+    </section>
 
-  <form class="order" id="form" novalidate>
-    <label for="name">আপনার নাম<span class="en">Your name</span></label>
-    <input id="name" required autocomplete="name">
-    <p class="err">নাম লিখুন<span class="en">Please write your name</span></p>
+    <section class="order-section" id="order">
 
-    <label for="phone">মোবাইল নম্বর<span class="en">Mobile number</span></label>
-    <input id="phone" required type="tel" inputmode="numeric" autocomplete="tel" maxlength="11" pattern="01[3-9][0-9]{8}" placeholder="01XXXXXXXXX">
-    <p class="err">১১ সংখ্যার নম্বর লিখুন (01 দিয়ে শুরু)<span class="en">Write 11 digits starting with 01</span></p>
+      <h2>অর্ডার করুন</h2>
 
-    <label for="addr">ঠিকানা<span class="en">Delivery address</span></label>
-    <textarea id="addr" required autocomplete="street-address" placeholder="বাসা, রাস্তা, এলাকা, জেলা"></textarea>
-    <p class="err">ঠিকানা লিখুন<span class="en">Please write your address</span></p>
+      <form id="orderForm" novalidate>
 
-    <label>কয়টি সেট লাগবে?<span class="en">How many sets? (1 set = 1 bedsheet + 2 pillow covers)</span></label>
-    <div class="qty">
-      <button type="button" id="minus" aria-label="কম / less">−</button>
-      <output id="qty" aria-live="polite">১</output>
-      <button type="button" id="plus" aria-label="বেশি / more">+</button>
-    </div>
+        <label for="name">আপনার নাম</label>
+        <input
+          id="name"
+          type="text"
+          autocomplete="name"
+          placeholder="আপনার নাম লিখুন"
+          required
+        >
 
-    <div class="bill"><div><span>সেটের দাম<span class="en">Set price</span></span><span id="sub"></span></div><div><span>ডেলিভারি চার্জ<span class="en">Delivery charge</span></span><span id="del"></span></div></div>
-    <div class="total"><span>মোট টাকা<span class="en">Total to pay</span></span><b id="total"></b></div>
-    
+        <label for="phone">মোবাইল নম্বর</label>
+        <input
+          id="phone"
+          type="tel"
+          inputmode="numeric"
+          autocomplete="tel"
+          maxlength="11"
+          placeholder="01XXXXXXXXX"
+          required
+        >
 
-    <button class="btn green" id="go" type="submit">অর্ডার করুন<span class="en">Place order</span></button>
-    <p class="failmsg" id="fail">অর্ডার যায়নি। আবার চেষ্টা করুন, অথবা ফোন করুন: <a id="failcall" href="#"></a><span class="en">Order not sent. Please try again or call us.</span></p>
-  </form>
+        <label for="address">সম্পূর্ণ ঠিকানা</label>
+        <textarea
+          id="address"
+          autocomplete="street-address"
+          placeholder="বাসা, রাস্তা, এলাকা ও জেলা লিখুন"
+          required
+        ></textarea>
 
-  <div class="done" id="done" tabindex="-1">
-    <h3>ধন্যবাদ! আপনার অর্ডার হয়েছে<span class="en">Thank you! Your order is placed</span></h3>
-    <div class="onum"><span>অর্ডার নম্বর<span class="en">Order number</span></span><b id="onum"></b></div>
-    <p id="sum" class="sum"></p>
-    <p>আমরা শীঘ্রই ফোন করে কনফার্ম করব। হাতে পেয়ে টাকা দিন।<span class="en">We will call you soon to confirm. Pay cash when you receive.</span></p>
-    <p class="note">অর্ডার নম্বরটি লিখে রাখুন<span class="en">Please note down your order number</span></p>
-  </div>
-</main>
+        <label>কয়টি সেট লাগবে?</label>
 
-<footer><b>Lagbei</b><br>lagbei.shop</footer>
+        <div class="quantity">
+          <button type="button" id="minus" aria-label="কম">−</button>
+          <output id="quantity" aria-live="polite">১</output>
+          <button type="button" id="plus" aria-label="বেশি">+</button>
+        </div>
 
-<div class="sticky" id="sticky"><a class="btn" href="#order">অর্ডার করুন – Order now – <span id="sp"></span></a></div>
+        <div class="bill">
+          <div class="bill-row">
+            <span>পণ্যের দাম</span>
+            <span id="subtotal">৳১,৮০০</span>
+          </div>
 
+          <div class="bill-row">
+            <span>ডেলিভারি চার্জ</span>
+            <span id="delivery">৳৮০</span>
+          </div>
 
-/* ===== এই লাইনগুলো বদলান / EDIT THESE ===== */
-var PRICE = 1800;            // এখনকার দাম / sale price (taka)
-var DELIVERY = 80;           // ডেলিভারি চার্জ / delivery charge (taka)
-var OLD = 2500;              // আগের দাম / old price (taka)
-var PHONE = "01XXXXXXXXX";   // আপনার মোবাইল নম্বর / your mobile number
-var ORDER_URL = "https://script.google.com/macros/s/AKfycbwjT0uooSzUkLHNIAgacN7KnxUl1I4x_zce55ptN13g1FwY4nLLvXM1haa8FbDU7rEhFA/exec";          // Google Apps Script link (see setup steps)
-/* ========================================== */
-var q = 1, bn = "০১২৩৪৫৬৭৮৯";
-function B(n){ return String(n).replace(/\d/g,function(d){return bn[d];}); }
-function taka(n){ return "৳" + B(n.toLocaleString("en-US")); }
-function $(i){ return document.getElementById(i); }
-function upd(){ $("qty").textContent = B(q); $("sub").textContent = taka(PRICE*q); $("del").textContent = taka(DELIVERY); $("total").textContent = taka(PRICE*q+DELIVERY); }
-$("priceTop").textContent = taka(PRICE);
-$("sp").textContent = taka(PRICE);
-$("delA").textContent = taka(DELIVERY);
-$("delB").textContent = "Tk " + DELIVERY;
-$("oldTop").textContent = taka(OLD);
-$("save").textContent = taka(OLD-PRICE);
-$("saveEn").textContent = "Tk " + (OLD-PRICE);
-$("plus").onclick = function(){ if(q<10){q++;upd();} };
-$("minus").onclick = function(){ if(q>1){q--;upd();} };
-upd();
-var vb=document.getElementById("vdata");
-if(vb){var s=atob(vb.textContent.trim()),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);$("vid").src=URL.createObjectURL(new Blob([a],{type:"video/mp4"}));}
-$("failcall").textContent = PHONE; $("failcall").href = "tel:" + PHONE;
+          <div class="bill-total">
+            <span>সর্বমোট</span>
+            <span id="total">৳১,৮৮০</span>
+          </div>
+        </div>
 
-var ph = $("phone");
-ph.addEventListener("input", function(){
-  ph.value = ph.value.replace(/[০-৯]/g,function(d){return bn.indexOf(d);}).replace(/\D/g,"");
-});
+        <button class="submit-button" id="submitButton" type="submit">
+          অর্ডার করুন
+        </button>
 
-function send(d){
-  if(!ORDER_URL) return Promise.resolve("LB-TEST");
-  var ctl = new AbortController(), t = setTimeout(function(){ctl.abort();},18000);
-  return fetch(ORDER_URL,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d),signal:ctl.signal})
-    .then(function(r){return r.json();})
-    .then(function(j){ clearTimeout(t); if(!j||!j.ok) throw new Error("fail"); return j.order; });
-}
+        <p class="error" id="errorMessage">
+          অর্ডার পাঠানো যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।
+        </p>
 
-var form = $("form");
-form.addEventListener("submit", function(e){
-  e.preventDefault();
-  if(!form.checkValidity()){ form.classList.add("bad"); form.querySelector(":invalid").focus(); return; }
-  var btn = $("go"); $("fail").style.display = "none"; btn.disabled = true;
-  var d = {name:$("name").value.trim(), phone:ph.value, address:$("addr").value.trim(), qty:q, subtotal:PRICE*q, delivery:DELIVERY, total:PRICE*q+DELIVERY, payment:"Cash on delivery"};
-  send(d).then(function(no){
-    if (typeof fbq === "function") {
-  fbq('track', 'Lead');
-}
-    $("onum").textContent = no;
-    $("sum").textContent = "নাম / Name: "+d.name+"\nমোবাইল / Phone: "+d.phone+"\nঠিকানা / Address: "+d.address+"\nসংখ্যা / Quantity: "+d.qty+"\nডেলিভারি / Delivery: "+d.delivery+" Tk\nমোট / Total: "+d.total+" Tk";
-    form.style.display = "none";
-    var x = $("done"); x.style.display = "block"; x.focus();
-    x.scrollIntoView({behavior:"smooth",block:"center"});
-  }).catch(function(){ btn.disabled = false; $("fail").style.display = "block"; });
-});
+      </form>
+    </section>
 
-var st = $("sticky");
-if("IntersectionObserver" in window){
-  new IntersectionObserver(function(en){ st.classList.toggle("off", en[0].isIntersecting); }).observe(form);
-}
-</script>
+    <section class="success" id="successMessage" tabindex="-1">
+      <h2>আপনার অর্ডার গ্রহণ করা হয়েছে।</h2>
+
+      <p>আপনার অর্ডার নম্বর:</p>
+      <p class="order-number" id="orderNumber"></p>
+
+      <p>অর্ডার নিশ্চিত করতে আমরা আপনার সঙ্গে যোগাযোগ করব।</p>
+      <p>পণ্য হাতে পেয়ে টাকা পরিশোধ করবেন।</p>
+    </section>
+
+  </main>
+
+  <footer>
+    Lagbei | lagbei.shop
+  </footer>
+
+  <script>
+    /* ================================
+       WEBSITE SETTINGS
+    ================================= */
+
+    var PRICE = 1800;
+    var DELIVERY = 80;
+
+    var ORDER_URL =
+      "https://script.google.com/macros/s/AKfycbwjT0uooSzUkLHNIAgacN7KnxUl1I4x_zce55ptN13g1FwY4nLLvXM1haa8FbDU7rEhFA/exec";
+
+    /* Add your real business phone number here */
+    var PHONE = "01XXXXXXXXX";
+
+    /* ================================
+       ORDER CALCULATIONS
+    ================================= */
+
+    var quantity = 1;
+    var bengaliDigits = "০১২৩৪৫৬৭৮৯";
+
+    function bengaliNumber(number) {
+      return String(number).replace(/[0-9]/g, function(digit) {
+        return bengaliDigits[Number(digit)];
+      });
+    }
+
+    function taka(amount) {
+      return "৳" + bengaliNumber(
+        Number(amount).toLocaleString("en-US")
+      );
+    }
+
+    function updateBill() {
+      var subtotal = PRICE * quantity;
+      var total = subtotal + DELIVERY;
+
+      document.getElementById("quantity").textContent =
+        bengaliNumber(quantity);
+
+      document.getElementById("subtotal").textContent =
+        taka(subtotal);
+
+      document.getElementById("delivery").textContent =
+        taka(DELIVERY);
+
+      document.getElementById("total").textContent =
+        taka(total);
+    }
+
+    document.getElementById("plus").addEventListener("click", function() {
+      if (quantity < 10) {
+        quantity++;
+        updateBill();
+      }
+    });
+
+    document.getElementById("minus").addEventListener("click", function() {
+      if (quantity > 1) {
+        quantity--;
+        updateBill();
+      }
+    });
+
+    updateBill();
+
+    /* ================================
+       PHONE NUMBER INPUT
+    ================================= */
+
+    var phoneInput = document.getElementById("phone");
+
+    phoneInput.addEventListener("input", function() {
+      phoneInput.value = phoneInput.value
+        .replace(/[০-৯]/g, function(digit) {
+          return bengaliDigits.indexOf(digit);
+        })
+        .replace(/\D/g, "")
+        .slice(0, 11);
+    });
+
+    /* ================================
+       SEND ORDER TO GOOGLE SHEETS
+    ================================= */
+
+    function sendOrder(orderData) {
+      var controller = new AbortController();
+
+      var timeout = setTimeout(function() {
+        controller.abort();
+      }, 20000);
+
+      return fetch(ORDER_URL, {
+        method: "POST",
+        headers: {
+          "Content-Type": "text/plain;charset=utf-8"
+        },
+        body: JSON.stringify(orderData),
+        signal: controller.signal
+      })
+      .then(function(response) {
+        if (!response.ok) {
+          throw new Error("Request failed");
+        }
+
+        return response.json();
+      })
+      .then(function(result) {
+        clearTimeout(timeout);
+
+        if (!result || !result.ok || !result.order) {
+          throw new Error("Order was not confirmed");
+        }
+
+        return result.order;
+      })
+      .catch(function(error) {
+        clearTimeout(timeout);
+        throw error;
+      });
+    }
+
+    /* ================================
+       SUBMIT ORDER
+    ================================= */
+
+    var form = document.getElementById("orderForm");
+    var submitButton = document.getElementById("submitButton");
+    var errorMessage = document.getElementById("errorMessage");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      var name = document.getElementById("name").value.trim();
+      var phone = phoneInput.value.trim();
+      var address = document.getElementById("address").value.trim();
+
+      errorMessage.style.display = "none";
+
+      if (!name || !phone || !address) {
+        alert("নাম, মোবাইল নম্বর ও ঠিকানা পূরণ করুন।");
+        return;
+      }
+
+      if (!/^01[3-9][0-9]{8}$/.test(phone)) {
+        alert("সঠিক ১১ সংখ্যার মোবাইল নম্বর লিখুন।");
+        phoneInput.focus();
+        return;
+      }
+
+      var subtotal = PRICE * quantity;
+      var total = subtotal + DELIVERY;
+
+      var orderData = {
+        name: name,
+        phone: phone,
+        address: address,
+        qty: quantity,
+        subtotal: subtotal,
+        delivery: DELIVERY,
+        total: total,
+        payment: "Cash on delivery"
+      };
+
+      submitButton.disabled = true;
+      submitButton.textContent = "অর্ডার পাঠানো হচ্ছে...";
+
+      sendOrder(orderData)
+        .then(function(orderNumber) {
+
+          if (typeof fbq === "function") {
+            fbq("track", "Lead");
+          }
+
+          document.getElementById("orderNumber").textContent =
+            orderNumber;
+
+          form.style.display = "none";
+
+          var success = document.getElementById("successMessage");
+          success.style.display = "block";
+
+          success.focus();
+
+          success.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+          });
+
+        })
+        .catch(function() {
+          submitButton.disabled = false;
+          submitButton.textContent = "অর্ডার করুন";
+          errorMessage.style.display = "block";
+        });
+    });
+  </script>
+
 </body>
 </html>
