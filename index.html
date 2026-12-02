@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Lagbei | Premium Bedsheets</title>
   <meta name="theme-color" content="#291923">
 
@@ -18,11 +17,9 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-
     fbq('init', '1835269437687172');
     fbq('track', 'PageView');
   </script>
-
   <noscript>
     <img height="1" width="1" style="display:none"
       src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"
@@ -39,7 +36,6 @@
       --plum: #291923;
       --plum-light: #402634;
       --burgundy: #713846;
-      --burgundy-dark: #542936;
       --gold: #D5AD70;
       --gold-light: #E9D0A7;
       --sand: #E9DCC8;
@@ -50,9 +46,7 @@
       --danger: #9A3038;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
@@ -64,33 +58,30 @@
       background: var(--sand);
       color: var(--ink);
       font-family: "Hind Siliguri", sans-serif;
-      font-size: 19px;
+      font-size: 18px;
       line-height: 1.5;
     }
 
     .container {
       width: 100%;
-      max-width: 570px;
+      max-width: 590px;
       margin: 0 auto;
-      padding: 0 18px;
+      padding: 0 17px;
     }
-
-    /* BRAND HEADER */
 
     .top {
       background: var(--plum);
       color: var(--gold-light);
       text-align: center;
-      padding: 20px 0 16px;
+      padding: 19px 0 16px;
       border-bottom: 2px solid var(--gold);
     }
 
     .logo {
       font-family: "Playfair Display", serif;
-      font-size: 32px;
+      font-size: 33px;
       font-weight: 700;
       letter-spacing: 1.5px;
-      color: var(--gold-light);
     }
 
     .brand-line {
@@ -101,192 +92,148 @@
       color: var(--gold);
     }
 
-    /* PRODUCT */
-
-    .product {
-      padding-top: 20px;
-    }
-
-    .image-frame {
-      padding: 6px;
-      background: linear-gradient(
-        135deg,
-        var(--gold-light),
-        var(--gold),
-        #9C754B
-      );
-      border-radius: 13px;
-      box-shadow: 0 12px 28px rgba(41, 25, 35, 0.17);
-    }
-
-    .product-image {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 9px;
-      object-fit: cover;
-      background: var(--sand-light);
-    }
-
-    .product-info {
+    .intro {
+      padding: 25px 0 12px;
       text-align: center;
-      padding: 22px 0 8px;
     }
 
-    .eyebrow {
-      color: var(--burgundy);
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 5px 0 7px;
+    .intro h1 {
+      margin: 0;
       color: var(--plum);
       font-size: 29px;
       line-height: 1.35;
-      font-weight: 700;
     }
 
     .english {
       display: block;
       font-family: Arial, sans-serif;
-      font-size: 14px;
-      line-height: 1.45;
+      font-size: 13px;
+      line-height: 1.5;
       font-weight: 400;
       color: var(--muted);
     }
 
-    .product-details {
-      margin: 12px 0 0;
-      color: var(--ink);
-      font-size: 18px;
-      line-height: 1.7;
+    .intro p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 16px;
     }
 
-    .price-box {
-      margin: 19px 0 15px;
-      padding: 15px;
-      background: var(--plum);
-      border: 1px solid var(--gold);
-      border-radius: 12px;
-      color: var(--gold-light);
-    }
-
-    .price-label {
-      font-size: 15px;
-      color: var(--gold);
-    }
-
-    .price {
-      margin: 0;
-      font-size: 37px;
-      font-weight: 700;
-      line-height: 1.25;
-      color: var(--gold-light);
-    }
-
-    .delivery {
-      margin-top: 5px;
-      font-size: 15px;
-      color: var(--sand);
-    }
-
-    /* BUTTONS */
-
-    .button {
-      display: flex;
-      width: 100%;
-      min-height: 58px;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 18px;
-      border: 0;
-      border-radius: 9px;
-      background: var(--gold);
+    .section-title {
+      margin: 25px 0 5px;
       color: var(--plum);
-      font-family: "Hind Siliguri", sans-serif;
-      font-size: 22px;
-      font-weight: 700;
-      text-decoration: none;
+      font-size: 24px;
       text-align: center;
-      cursor: pointer;
-      box-shadow: 0 4px 0 #987348;
-      transition: transform 0.15s ease, background 0.15s ease;
     }
 
-    .button:active {
-      transform: translateY(2px);
-      box-shadow: 0 2px 0 #987348;
+    .section-subtitle {
+      margin: 0 0 17px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
     }
 
-    .button:focus-visible {
-      outline: 3px solid var(--burgundy);
-      outline-offset: 4px;
+    /* DESIGN CARDS */
+
+    .design-list {
+      display: grid;
+      gap: 19px;
     }
 
-    .button .english {
-      color: #4B352A;
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .order-link {
-      margin-top: 14px;
-    }
-
-    /* SIMPLE PRODUCT DETAILS */
-
-    .details-card {
-      margin: 24px 0;
-      padding: 19px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
+    .design-card {
+      position: relative;
+      overflow: hidden;
+      border: 2px solid var(--line);
+      border-radius: 13px;
       background: var(--sand-light);
+      box-shadow: 0 5px 14px rgba(41,25,35,.08);
+      cursor: pointer;
+      transition: border-color .15s, box-shadow .15s;
     }
 
-    .details-title {
-      margin: 0 0 12px;
-      color: var(--plum);
-      font-size: 22px;
-      text-align: center;
+    .design-card.selected {
+      border: 3px solid var(--burgundy);
+      box-shadow: 0 5px 18px rgba(84,41,54,.2);
     }
 
-    .detail-row {
+    .design-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #D6C5B1;
+    }
+
+    .design-bottom {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
+      justify-content: space-between;
       gap: 12px;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line);
+      padding: 13px 14px;
     }
 
-    .detail-row:last-child {
-      border-bottom: 0;
+    .design-name {
+      color: var(--plum);
+      font-size: 20px;
+      font-weight: 700;
     }
 
-    .detail-icon {
-      flex: 0 0 30px;
+    .design-name .english {
+      font-size: 12px;
+    }
+
+    .select-design {
+      display: flex;
+      flex-shrink: 0;
+      align-items: center;
+      gap: 7px;
+      color: var(--burgundy-dark, #542936);
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .select-design input {
+      width: 23px;
+      height: 23px;
+      margin: 0;
+      accent-color: var(--burgundy);
+      cursor: pointer;
+    }
+
+    .design-card.selected .design-name {
       color: var(--burgundy);
-      font-size: 21px;
+    }
+
+    .price-note {
+      margin: 19px 0 24px;
+      padding: 15px;
+      border: 1px solid var(--gold);
+      border-radius: 10px;
+      background: var(--plum);
+      color: var(--gold-light);
       text-align: center;
     }
 
-    .detail-text {
-      font-size: 17px;
-      font-weight: 600;
+    .price-note strong {
+      display: block;
+      font-size: 32px;
+      line-height: 1.3;
+    }
+
+    .price-note .english {
+      color: var(--sand);
     }
 
     /* ORDER FORM */
 
     .order-section {
-      margin: 30px 0;
+      margin: 28px 0;
       padding: 22px 18px;
       background: var(--plum);
       border: 1px solid var(--gold);
       border-radius: 14px;
-      box-shadow: 0 10px 24px rgba(41, 25, 35, 0.12);
+      box-shadow: 0 10px 24px rgba(41,25,35,.12);
       color: var(--sand-light);
     }
 
@@ -300,8 +247,23 @@
     .order-intro {
       margin: 0 0 18px;
       color: var(--sand);
-      font-size: 15px;
+      font-size: 14px;
       text-align: center;
+    }
+
+    .selected-summary {
+      margin: 0 0 18px;
+      padding: 13px;
+      border: 1px solid var(--gold);
+      border-radius: 9px;
+      background: var(--plum-light);
+      color: var(--gold-light);
+      text-align: center;
+    }
+
+    .selected-summary strong {
+      display: block;
+      font-size: 20px;
     }
 
     label {
@@ -317,7 +279,8 @@
       font-size: 13px;
     }
 
-    input,
+    input[type="text"],
+    input[type="tel"],
     textarea {
       display: block;
       width: 100%;
@@ -328,7 +291,7 @@
       background: var(--sand-light);
       color: var(--ink);
       font-family: "Hind Siliguri", sans-serif;
-      font-size: 19px;
+      font-size: 18px;
     }
 
     input::placeholder,
@@ -344,11 +307,9 @@
     }
 
     textarea {
-      min-height: 100px;
+      min-height: 95px;
       resize: vertical;
     }
-
-    /* QUANTITY */
 
     .quantity {
       display: flex;
@@ -366,13 +327,7 @@
       background: var(--plum-light);
       color: var(--gold-light);
       font-size: 32px;
-      font-weight: 600;
       cursor: pointer;
-    }
-
-    .quantity button:focus-visible {
-      outline: 3px solid var(--gold-light);
-      outline-offset: 3px;
     }
 
     .quantity output {
@@ -383,8 +338,6 @@
       font-weight: 700;
     }
 
-    /* PRICE SUMMARY */
-
     .bill {
       margin-top: 20px;
       padding: 15px;
@@ -393,40 +346,63 @@
       background: var(--plum-light);
     }
 
-    .bill-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 6px 0;
-      color: var(--sand-light);
-      font-size: 17px;
-    }
-
-    .bill-row span:last-child {
-      font-weight: 600;
-      text-align: right;
-    }
-
+    .bill-row,
     .bill-total {
       display: flex;
       justify-content: space-between;
       gap: 10px;
+    }
+
+    .bill-row {
+      padding: 6px 0;
+      color: var(--sand-light);
+      font-size: 16px;
+    }
+
+    .bill-total {
       margin-top: 10px;
       padding-top: 13px;
       border-top: 1px solid var(--gold);
       color: var(--gold-light);
-      font-size: 22px;
+      font-size: 21px;
       font-weight: 700;
     }
 
-    .submit-button {
-      margin-top: 22px;
-      min-height: 62px;
-      font-size: 23px;
+    .bill-row span:last-child,
+    .bill-total span:last-child {
+      text-align: right;
+      white-space: nowrap;
     }
 
-    .submit-button:disabled {
-      opacity: 0.6;
+    .button {
+      display: flex;
+      width: 100%;
+      min-height: 60px;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 16px;
+      border: 0;
+      border-radius: 9px;
+      background: var(--gold);
+      color: var(--plum);
+      font-family: "Hind Siliguri", sans-serif;
+      font-size: 21px;
+      font-weight: 700;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 0 4px 0 #987348;
+    }
+
+    .button .english {
+      margin-left: 7px;
+      color: #4B352A;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .button:disabled {
+      opacity: .6;
       cursor: not-allowed;
     }
 
@@ -437,11 +413,9 @@
       border-radius: 7px;
       background: #F0D6D1;
       color: #70262D;
-      font-size: 16px;
+      font-size: 15px;
       text-align: center;
     }
-
-    /* SUCCESS MESSAGE */
 
     .success {
       display: none;
@@ -457,20 +431,16 @@
     .success h2 {
       margin: 0 0 12px;
       color: var(--gold-light);
-      font-size: 26px;
+      font-size: 25px;
     }
 
-    .success p {
-      margin: 8px 0;
-    }
+    .success p { margin: 8px 0; }
 
     .order-number {
       color: var(--gold-light);
       font-size: 27px;
       font-weight: 700;
     }
-
-    /* FOOTER */
 
     footer {
       margin-top: 35px;
@@ -489,16 +459,12 @@
       font-size: 25px;
     }
 
-    /* MOBILE ORDER BUTTON */
-
     .mobile-order {
       display: none;
     }
 
     @media (max-width: 600px) {
-      body {
-        padding-bottom: 84px;
-      }
+      body { padding-bottom: 82px; }
 
       .mobile-order {
         display: block;
@@ -515,18 +481,12 @@
       .mobile-order .button {
         min-height: 53px;
         margin: 0 auto;
-        font-size: 20px;
       }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      * {
-        transition: none !important;
-      }
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
     }
   </style>
 </head>
@@ -542,91 +502,160 @@
 
   <main class="container">
 
-    <!-- PRODUCT IMAGE -->
-    <section class="product">
-
-      <div class="image-frame">
-        <img
-          class="product-image"
-          src="product.jpg"
-          alt="Lagbei embroidered bedsheet set"
-        >
-      </div>
-
-      <div class="product-info">
-
-        <div class="eyebrow">Lagbei Collection</div>
-
-        <h1>
-          এমব্রয়ডারি বেডশিট সেট
-          <span class="english">Embroidered Bedsheet Set</span>
-        </h1>
-
-        <p class="product-details">
-          ১টি বেডশিট + ২টি বালিশের কভার
-          <span class="english">1 Bedsheet + 2 Pillow Covers</span>
-        </p>
-
-        <p class="product-details">
-          সাইজ: ৮.৫ ফুট × ৭.৫ ফুট
-          <span class="english">Size: 8.5 ft × 7.5 ft</span>
-        </p>
-
-        <div class="price-box">
-          <div class="price-label">
-            পণ্যের দাম / Product Price
-          </div>
-
-          <div class="price">৳১,৮০০</div>
-
-          <div class="delivery">
-            ডেলিভারি চার্জ: ৳৮০
-            <br>
-            Delivery charge: Tk 80
-          </div>
-        </div>
-
-        <a class="button order-link" href="#order">
-          অর্ডার করুন
-          <span class="english">ORDER NOW</span>
-        </a>
-
-      </div>
+    <section class="intro">
+      <h1>
+        আপনার পছন্দের ডিজাইন বেছে নিন
+        <span class="english">Choose Your Preferred Design</span>
+      </h1>
+      <p>
+        প্রতিটি ডিজাইনের দাম একই
+        <span class="english">All designs have the same price</span>
+      </p>
     </section>
 
-    <!-- PRODUCT DETAILS -->
-    <section class="details-card">
-
-      <h2 class="details-title">
-        সেটে যা থাকছে
-        <span class="english">What is included</span>
+    <!-- DESIGN SELECTION -->
+    <section aria-labelledby="designHeading">
+      <h2 class="section-title" id="designHeading">
+        বেডশিটের ডিজাইন
+        <span class="english">Bedsheet Designs</span>
       </h2>
 
-      <div class="detail-row">
-        <div class="detail-icon">01</div>
-        <div class="detail-text">
-          ১টি এমব্রয়ডারি বেডশিট
-          <span class="english">1 embroidered bedsheet</span>
-        </div>
-      </div>
+      <p class="section-subtitle">
+        একটি ডিজাইন নির্বাচন করুন / Select one design
+      </p>
 
-      <div class="detail-row">
-        <div class="detail-icon">02</div>
-        <div class="detail-text">
-          ২টি বালিশের কভার
-          <span class="english">2 pillow covers</span>
-        </div>
-      </div>
+      <div class="design-list" id="designList">
 
-      <div class="detail-row">
-        <div class="detail-icon">03</div>
-        <div class="detail-text">
-          পণ্য হাতে পেয়ে টাকা পরিশোধ
-          <span class="english">Cash on delivery</span>
-        </div>
-      </div>
+        <label class="design-card selected" for="design1">
+          <img class="design-image" src="design-1.jpg" alt="Bedsheet Design 1">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০১
+              <span class="english">Design 01</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design1"
+                value="Design 01" checked>
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
 
+        <label class="design-card" for="design2">
+          <img class="design-image" src="design-2.jpg" alt="Bedsheet Design 2">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০২
+              <span class="english">Design 02</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design2"
+                value="Design 02">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+        <label class="design-card" for="design3">
+          <img class="design-image" src="design-3.jpg" alt="Bedsheet Design 3">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০৩
+              <span class="english">Design 03</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design3"
+                value="Design 03">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+        <label class="design-card" for="design4">
+          <img class="design-image" src="design-4.jpg" alt="Bedsheet Design 4">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০৪
+              <span class="english">Design 04</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design4"
+                value="Design 04">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+        <label class="design-card" for="design5">
+          <img class="design-image" src="design-5.jpg" alt="Bedsheet Design 5">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০৫
+              <span class="english">Design 05</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design5"
+                value="Design 05">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+        <label class="design-card" for="design6">
+          <img class="design-image" src="design-6.jpg" alt="Bedsheet Design 6">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০৬
+              <span class="english">Design 06</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design6"
+                value="Design 06">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+        <label class="design-card" for="design7">
+          <img class="design-image" src="design-7.jpg" alt="Bedsheet Design 7">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০৭
+              <span class="english">Design 07</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design7"
+                value="Design 07">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+        <label class="design-card" for="design8">
+          <img class="design-image" src="design-8.jpg" alt="Bedsheet Design 8">
+          <div class="design-bottom">
+            <div class="design-name">
+              ডিজাইন ০৮
+              <span class="english">Design 08</span>
+            </div>
+            <div class="select-design">
+              <input type="radio" name="design" id="design8"
+                value="Design 08">
+              <span>নির্বাচন করুন<br><small>Select</small></span>
+            </div>
+          </div>
+        </label>
+
+      </div>
     </section>
+
+    <div class="price-note">
+      পণ্যের দাম / Product Price
+      <strong>৳১,৮০০</strong>
+      <span class="english">1 Bedsheet + 2 Pillow Covers</span>
+      <span class="english">Size: 8.5 ft × 7.5 ft</span>
+      <span class="english">Delivery charge: Tk 80</span>
+    </div>
 
     <!-- ORDER FORM -->
     <section class="order-section" id="order">
@@ -637,10 +666,16 @@
       </h2>
 
       <p class="order-intro">
-        নিচের তথ্যগুলো পূরণ করুন
+        আপনার তথ্য পূরণ করুন
         <br>
-        Please enter your details below
+        Enter your details below
       </p>
+
+      <div class="selected-summary">
+        আপনার নির্বাচিত ডিজাইন
+        <span class="english" style="color:#D0BFAE;">Your selected design</span>
+        <strong id="selectedDesignName">Design 01</strong>
+      </div>
 
       <form id="orderForm" novalidate>
 
@@ -648,41 +683,24 @@
           আপনার নাম
           <span class="english">Your Name</span>
         </label>
-
-        <input
-          id="name"
-          type="text"
-          autocomplete="name"
-          placeholder="নাম লিখুন / Enter your name"
-          required
-        >
+        <input id="name" type="text" autocomplete="name"
+          placeholder="নাম লিখুন / Enter your name" required>
 
         <label for="phone">
           মোবাইল নম্বর
           <span class="english">Mobile Number</span>
         </label>
-
-        <input
-          id="phone"
-          type="tel"
-          inputmode="numeric"
-          autocomplete="tel"
-          maxlength="11"
-          placeholder="01XXXXXXXXX"
-          required
-        >
+        <input id="phone" type="tel" inputmode="numeric"
+          autocomplete="tel" maxlength="11"
+          placeholder="01XXXXXXXXX" required>
 
         <label for="address">
           ডেলিভারির ঠিকানা
           <span class="english">Delivery Address</span>
         </label>
-
-        <textarea
-          id="address"
-          autocomplete="street-address"
+        <textarea id="address" autocomplete="street-address"
           placeholder="বাসা, রাস্তা, এলাকা, জেলা লিখুন&#10;House, road, area and district"
-          required
-        ></textarea>
+          required></textarea>
 
         <label>
           কয়টি সেট লাগবে?
@@ -696,38 +714,22 @@
         </div>
 
         <div class="bill">
-
           <div class="bill-row">
-            <span>
-              পণ্যের দাম
-              <span class="english">Product price</span>
-            </span>
+            <span>পণ্যের দাম <small> / Product price</small></span>
             <span id="subtotal">৳১,৮০০</span>
           </div>
-
           <div class="bill-row">
-            <span>
-              ডেলিভারি চার্জ
-              <span class="english">Delivery charge</span>
-            </span>
+            <span>ডেলিভারি চার্জ <small> / Delivery</small></span>
             <span id="delivery">৳৮০</span>
           </div>
-
           <div class="bill-total">
-            <span>
-              সর্বমোট
-              <span class="english" style="color:#D0BFAE;">Total to pay</span>
-            </span>
+            <span>সর্বমোট <small> / Total</small></span>
             <span id="total">৳১,৮৮০</span>
           </div>
-
         </div>
 
-        <button
-          class="button submit-button"
-          id="submitButton"
-          type="submit"
-        >
+        <button class="button" id="submitButton" type="submit"
+          style="margin-top:22px;">
           অর্ডার নিশ্চিত করুন
           <span class="english">CONFIRM ORDER</span>
         </button>
@@ -741,41 +743,32 @@
       </form>
     </section>
 
-    <!-- ORDER CONFIRMATION -->
+    <!-- SUCCESS -->
     <section class="success" id="successMessage" tabindex="-1">
-
       <h2>
-        ধন্যবাদ! অর্ডার গ্রহণ করা হয়েছে।
-        <span class="english" style="color:#D0BFAE;">Thank you! Your order has been received.</span>
+        আপনার অর্ডার গ্রহণ করা হয়েছে।
+        <span class="english" style="color:#D0BFAE;">Your order has been received.</span>
       </h2>
-
-      <p>
-        আপনার অর্ডার নম্বর
-        <span class="english">Your order number</span>
-      </p>
-
+      <p>আপনার অর্ডার নম্বর / Your order number</p>
       <p class="order-number" id="orderNumber"></p>
-
+      <p id="successDesign"></p>
       <p>
         অর্ডার নিশ্চিত করতে আমরা আপনাকে ফোন করব।
         <span class="english">We will call you to confirm your order.</span>
       </p>
-
       <p>
         পণ্য হাতে পেয়ে টাকা পরিশোধ করবেন।
         <span class="english">Pay when you receive your order.</span>
       </p>
-
     </section>
 
   </main>
 
   <footer>
-    <strong>Lagbei</strong>
+    <strong style="font-family:'Playfair Display',serif;font-size:25px;color:#E9D0A7;">Lagbei</strong>
     lagbei.shop
   </footer>
 
-  <!-- MOBILE QUICK ORDER BUTTON -->
   <div class="mobile-order">
     <a class="button" href="#order">
       অর্ডার করুন / ORDER NOW
@@ -789,12 +782,6 @@
 
     var PRICE = 1800;
     var DELIVERY = 80;
-
-    /*
-      This is the Apps Script URL from your
-      previous code, using the standard
-      script.google.com address.
-    */
 
     var ORDER_URL =
       "https://script.google.com/macros/s/AKfycbwjT0uooSzUkLHNIAgacN7KnxUl1I4x_zce55ptN13g1FwY4nLLvXM1haa8FbDU7rEhFA/exec";
@@ -819,7 +806,38 @@
     }
 
     /* =================================
-       UPDATE TOTAL
+       DESIGN SELECTION
+    ================================= */
+
+    var designRadios = document.querySelectorAll(
+      'input[name="design"]'
+    );
+
+    function getSelectedDesign() {
+      var selected = document.querySelector(
+        'input[name="design"]:checked'
+      );
+      return selected ? selected.value : "";
+    }
+
+    function updateDesignSelection() {
+      document.querySelectorAll(".design-card").forEach(function(card) {
+        var radio = card.querySelector('input[name="design"]');
+        card.classList.toggle("selected", radio.checked);
+      });
+
+      document.getElementById("selectedDesignName").textContent =
+        getSelectedDesign();
+    }
+
+    designRadios.forEach(function(radio) {
+      radio.addEventListener("change", updateDesignSelection);
+    });
+
+    updateDesignSelection();
+
+    /* =================================
+       QUANTITY AND BILL
     ================================= */
 
     function updateBill() {
@@ -856,7 +874,7 @@
     updateBill();
 
     /* =================================
-       PHONE NUMBER
+       PHONE INPUT
     ================================= */
 
     var phoneInput = document.getElementById("phone");
@@ -871,7 +889,7 @@
     });
 
     /* =================================
-       GOOGLE SHEETS ORDER SUBMISSION
+       GOOGLE SHEETS SUBMISSION
     ================================= */
 
     function sendOrder(orderData) {
@@ -893,7 +911,6 @@
         if (!response.ok) {
           throw new Error("Request failed");
         }
-
         return response.json();
       })
       .then(function(result) {
@@ -925,8 +942,14 @@
       var name = document.getElementById("name").value.trim();
       var phone = phoneInput.value.trim();
       var address = document.getElementById("address").value.trim();
+      var design = getSelectedDesign();
 
       errorMessage.style.display = "none";
+
+      if (!design) {
+        alert("একটি ডিজাইন নির্বাচন করুন। / Please select a design.");
+        return;
+      }
 
       if (!name || !phone || !address) {
         alert("সব তথ্য পূরণ করুন। / Please fill in all fields.");
@@ -946,6 +969,8 @@
         name: name,
         phone: phone,
         address: address,
+        design: design,
+        designName: design,
         qty: quantity,
         subtotal: subtotal,
         delivery: DELIVERY,
@@ -966,18 +991,19 @@
           document.getElementById("orderNumber").textContent =
             orderNumber;
 
+          document.getElementById("successDesign").textContent =
+            "নির্বাচিত ডিজাইন: " + design + " / Selected design: " + design;
+
           form.style.display = "none";
 
           var success = document.getElementById("successMessage");
           success.style.display = "block";
-
           success.focus();
 
           success.scrollIntoView({
             behavior: "smooth",
             block: "center"
           });
-
         })
         .catch(function() {
           submitButton.disabled = false;
