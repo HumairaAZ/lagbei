@@ -2,841 +2,1127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#291923">
-  <title>Lagbei | Premium Bedsheets</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#291923">
+<title>Lagbei | Premium Bedsheets</title>
 
-  <!-- Meta Pixel -->
-  <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1835269437687172');
-    fbq('track', 'PageView');
-  </script>
-  <noscript>
-    <img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"/>
-  </noscript>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1835269437687172');
+fbq('track','PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"/>
+</noscript>
 
-  <style>
-    :root {
-      --background: #21171d;
-      --surface: #30212a;
-      --surface-light: #3b2933;
-      --burgundy: #754052;
-      --burgundy-dark: #59303e;
-      --gold: #d5ad70;
-      --gold-light: #ead4ad;
-      --text: #f0e4d5;
-      --muted: #c3b0a6;
-      --border: #654653;
-      --danger: #e6a49b;
-    }
+<style>
+:root {
+  --bg: #21171d;
+  --panel: #30212a;
+  --panel2: #3b2933;
+  --burgundy: #754052;
+  --gold: #d5ad70;
+  --gold-light: #ead4ad;
+  --text: #f0e4d5;
+  --muted: #c3b0a6;
+  --border: #654653;
+  --danger: #e6a49b;
+}
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-    body {
-      background: var(--background);
-      color: var(--text);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-    }
+html { scroll-behavior: smooth; }
 
-    button, input, textarea {
-      font: inherit;
-    }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
 
-    .page {
-      width: min(100% - 32px, 850px);
-      margin: auto;
-    }
+button, input, textarea { font: inherit; }
 
-    header {
-      text-align: center;
-      padding: 34px 12px 26px;
-      border-bottom: 1px solid var(--border);
-    }
+.page {
+  width: min(100% - 28px, 900px);
+  margin: auto;
+}
 
-    .brand {
-      color: var(--gold);
-      font-family: Georgia, serif;
-      font-size: clamp(38px, 8vw, 56px);
-      letter-spacing: 5px;
-      font-weight: normal;
-    }
+header {
+  text-align: center;
+  padding: 28px 10px 23px;
+  border-bottom: 1px solid var(--border);
+}
 
-    .tagline {
-      color: var(--muted);
-      font-size: 13px;
-      letter-spacing: 2px;
-      margin-top: 3px;
-    }
+.brand {
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 8vw, 55px);
+  letter-spacing: 5px;
+  font-weight: normal;
+}
 
-    .intro {
-      text-align: center;
-      padding: 30px 10px 20px;
-    }
+.tagline {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
 
-    .intro h1 {
-      color: var(--gold-light);
-      font-family: Georgia, serif;
-      font-size: clamp(24px, 5vw, 34px);
-      font-weight: normal;
-      margin-bottom: 8px;
-    }
+.intro {
+  text-align: center;
+  padding: 28px 8px 22px;
+}
 
-    .intro p {
-      color: var(--muted);
-      font-size: 14px;
-    }
+.intro h1 {
+  color: var(--gold-light);
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 5vw, 34px);
+  font-weight: normal;
+  line-height: 1.3;
+}
 
-    .price-line {
-      display: inline-block;
-      margin-top: 17px;
-      padding: 9px 17px;
-      border: 1px solid var(--gold);
-      border-radius: 4px;
-      color: var(--gold-light);
-      font-size: 14px;
-    }
+.intro p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 8px;
+}
 
-    .section-heading {
-      margin: 26px 0 14px;
-      color: var(--gold-light);
-      font-family: Georgia, serif;
-      font-size: 23px;
-      font-weight: normal;
-    }
+.price-pill {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 9px 17px;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  color: var(--gold-light);
+  font-weight: bold;
+  font-size: 15px;
+}
 
-    .section-subtitle {
-      color: var(--muted);
-      font-size: 13px;
-      margin-top: -8px;
-      margin-bottom: 17px;
-    }
+.how-to {
+  margin: 10px 0 24px;
+  padding: 15px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
 
-    .design-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
+.how-to-title {
+  color: var(--gold-light);
+  font-weight: bold;
+  margin-bottom: 9px;
+}
 
-    .design-card {
-      display: block;
-      position: relative;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: border-color .2s, background .2s;
-    }
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
 
-    .design-card.selected {
-      border: 2px solid var(--gold);
-      background: var(--surface-light);
-    }
+.step {
+  color: var(--muted);
+  font-size: 12px;
+}
 
-    .design-card input {
-      position: absolute;
-      opacity: 0;
-      width: 1px;
-      height: 1px;
-    }
+.step strong {
+  display: block;
+  color: var(--gold);
+  font-size: 14px;
+  margin-bottom: 3px;
+}
 
-    .design-card img {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      display: block;
-      object-fit: cover;
-      background: #49343e;
-    }
+.section-heading {
+  color: var(--gold-light);
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  margin-bottom: 4px;
+}
 
-    .design-info {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 12px;
-    }
+.section-subtitle {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
 
-    .design-name {
-      color: var(--text);
-      font-size: 14px;
-      font-weight: bold;
-    }
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
 
-    .design-price {
-      color: var(--gold-light);
-      font-size: 12px;
-      white-space: nowrap;
-    }
+.design-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: var(--panel);
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
 
-    .choose-mark {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 23px;
-      height: 23px;
-      flex-shrink: 0;
-      border: 1px solid var(--muted);
-      border-radius: 50%;
-      color: transparent;
-      font-size: 14px;
-    }
+.design-card.selected {
+  border-color: var(--gold);
+  background: var(--panel2);
+}
 
-    .design-card.selected .choose-mark {
-      background: var(--gold);
-      border-color: var(--gold);
-      color: var(--background);
-    }
+.design-card input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
 
-    .selection-summary {
-      margin-top: 22px;
-      padding: 18px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 7px;
-    }
+.image-wrap {
+  position: relative;
+  background: #49343e;
+}
 
-    .selection-summary h3 {
-      color: var(--gold-light);
-      font-family: Georgia, serif;
-      font-size: 20px;
-      font-weight: normal;
-      margin-bottom: 10px;
-    }
+.design-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  display: block;
+  object-fit: cover;
+}
 
-    .summary-line {
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      padding: 6px 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
+.selected-stamp {
+  display: none;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 7px 10px;
+  border-radius: 4px;
+  background: var(--gold);
+  color: #291923;
+  font-weight: bold;
+  font-size: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
 
-    .summary-line strong {
-      color: var(--text);
-      text-align: right;
-    }
+.design-card.selected .selected-stamp {
+  display: block;
+}
 
-    .summary-total {
-      border-top: 1px solid var(--border);
-      margin-top: 9px;
-      padding-top: 13px;
-      font-size: 17px;
-    }
+.design-info {
+  padding: 12px;
+}
 
-    .summary-total strong {
-      color: var(--gold);
-      font-size: 21px;
-    }
+.design-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
 
-    .selected-list {
-      color: var(--gold-light);
-      font-size: 13px;
-      padding: 7px 0 10px;
-      overflow-wrap: anywhere;
-    }
+.design-name {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: bold;
+}
 
-    .form-section {
-      margin: 30px 0 45px;
-    }
+.design-price {
+  color: var(--gold-light);
+  font-size: 13px;
+  white-space: nowrap;
+}
 
-    .form-section h2 {
-      color: var(--gold-light);
-      font-family: Georgia, serif;
-      font-weight: normal;
-      font-size: 25px;
-      margin-bottom: 5px;
-    }
+.select-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  margin-top: 11px;
+  padding: 10px 8px;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  color: var(--gold-light);
+  background: transparent;
+  font-size: 13px;
+  font-weight: bold;
+}
 
-    .form-section > p {
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 18px;
-    }
+.design-card.selected .select-button {
+  background: var(--gold);
+  color: #291923;
+}
 
-    .field {
-      margin-bottom: 16px;
-    }
+.select-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 19px;
+  height: 19px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 12px;
+}
 
-    .field label {
-      display: block;
-      color: var(--text);
-      font-size: 14px;
-      margin-bottom: 7px;
-    }
+.selection-section {
+  margin-top: 28px;
+  padding: 18px;
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+  background: var(--panel);
+  scroll-margin-top: 15px;
+}
 
-    .field input,
-    .field textarea {
-      width: 100%;
-      padding: 13px 14px;
-      border: 1px solid var(--border);
-      border-radius: 5px;
-      background: var(--surface);
-      color: var(--text);
-      outline: none;
-      font-size: 15px;
-    }
+.selection-heading {
+  color: var(--gold-light);
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: normal;
+}
 
-    .field input:focus,
-    .field textarea:focus {
-      border-color: var(--gold);
-    }
+.selection-hint {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 4px 0 15px;
+}
 
-    .field input::placeholder,
-    .field textarea::placeholder {
-      color: #a9949c;
-    }
+.empty-selection {
+  padding: 20px 10px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
 
-    .field textarea {
-      min-height: 95px;
-      resize: vertical;
-    }
+.selected-products {
+  display: grid;
+  gap: 10px;
+}
 
-    .payment-note {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 5px;
-      padding: 13px;
-      color: var(--muted);
-      font-size: 13px;
-      margin: 18px 0;
-    }
+.selected-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px;
+  background: var(--panel2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
 
-    .payment-note strong {
-      color: var(--gold-light);
-    }
+.selected-product img {
+  width: 67px;
+  height: 78px;
+  object-fit: cover;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
 
-    .order-button {
-      width: 100%;
-      padding: 16px;
-      border: none;
-      border-radius: 5px;
-      background: var(--gold);
-      color: #291923;
-      font-weight: bold;
-      font-size: 16px;
-      cursor: pointer;
-      transition: background .2s;
-    }
+.selected-product-info {
+  flex: 1;
+  min-width: 0;
+}
 
-    .order-button:hover {
-      background: var(--gold-light);
-    }
+.selected-product-info strong {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+}
 
-    .order-button:disabled {
-      opacity: .6;
-      cursor: wait;
-    }
+.selected-product-info span {
+  display: block;
+  color: var(--gold-light);
+  font-size: 13px;
+  margin-top: 3px;
+}
 
-    .message {
-      display: none;
-      margin-top: 17px;
-      padding: 15px;
-      border-radius: 5px;
-      font-size: 14px;
-      overflow-wrap: anywhere;
-    }
+.remove-button {
+  padding: 8px 10px;
+  border: 1px solid var(--danger);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--danger);
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
 
-    .message.success {
-      display: block;
-      background: #3b2933;
-      border: 1px solid var(--gold);
-      color: var(--gold-light);
-    }
+.bill {
+  margin-top: 17px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
 
-    .message.error {
-      display: block;
-      background: #40252b;
-      border: 1px solid var(--danger);
-      color: var(--danger);
-    }
+.bill-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
 
-    footer {
-      text-align: center;
-      border-top: 1px solid var(--border);
-      padding: 22px 10px 35px;
-      color: var(--muted);
-      font-size: 12px;
-    }
+.bill-row strong {
+  color: var(--text);
+  text-align: right;
+}
 
-    .mobile-order-bar {
-      display: none;
-    }
+.bill-total {
+  margin-top: 8px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+  font-size: 17px;
+}
 
-    @media (max-width: 520px) {
-      .page {
-        width: min(100% - 22px, 850px);
-      }
+.bill-total strong {
+  color: var(--gold);
+  font-size: 22px;
+}
 
-      header {
-        padding-top: 25px;
-      }
+.form-section {
+  margin: 30px 0 45px;
+  scroll-margin-top: 15px;
+}
 
-      .design-grid {
-        gap: 10px;
-      }
+.form-section h2 {
+  color: var(--gold-light);
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 26px;
+}
 
-      .design-info {
-        padding: 9px;
-      }
+.form-intro {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 4px 0 18px;
+}
 
-      .design-name {
-        font-size: 12px;
-      }
+.field {
+  margin-bottom: 16px;
+}
 
-      .design-price {
-        font-size: 11px;
-      }
+.field label {
+  display: block;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 7px;
+}
 
-      .selection-summary {
-        padding: 14px;
-      }
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 15px;
+  outline: none;
+}
 
-      .mobile-order-bar {
-        display: block;
-        position: sticky;
-        bottom: 0;
-        z-index: 5;
-        background: rgba(33, 23, 29, .96);
-        border-top: 1px solid var(--border);
-        padding: 10px 11px;
-      }
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--gold);
+}
 
-      .mobile-order-bar button {
-        width: 100%;
-        padding: 13px;
-        border: 0;
-        border-radius: 5px;
-        background: var(--gold);
-        color: #291923;
-        font-weight: bold;
-      }
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #a9949c;
+}
 
-      .form-section {
-        margin-bottom: 25px;
-      }
-    }
-  </style>
+.field textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.payment-note {
+  padding: 13px;
+  margin: 18px 0;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.payment-note strong {
+  color: var(--gold-light);
+}
+
+.order-button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 5px;
+  background: var(--gold);
+  color: #291923;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.order-button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.message {
+  display: none;
+  margin-top: 16px;
+  padding: 15px;
+  border-radius: 5px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.message.success {
+  display: block;
+  background: var(--panel2);
+  border: 1px solid var(--gold);
+  color: var(--gold-light);
+}
+
+.message.error {
+  display: block;
+  background: #40252b;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+}
+
+footer {
+  padding: 23px 10px 35px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.mobile-bar {
+  display: none;
+}
+
+@media(max-width: 520px) {
+  .page { width: min(100% - 20px, 900px); }
+
+  header { padding-top: 23px; }
+
+  .steps { gap: 7px; }
+
+  .step { font-size: 11px; }
+
+  .design-grid { gap: 9px; }
+
+  .design-info { padding: 9px; }
+
+  .design-name { font-size: 13px; }
+
+  .design-price { font-size: 11px; }
+
+  .select-button {
+    padding: 9px 4px;
+    font-size: 12px;
+  }
+
+  .selection-section { padding: 13px; }
+
+  .selected-product { gap: 9px; }
+
+  .selected-product img {
+    width: 57px;
+    height: 68px;
+  }
+
+  .remove-button {
+    padding: 7px;
+    font-size: 11px;
+  }
+
+  .mobile-bar {
+    display: block;
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    padding: 10px;
+    background: rgba(33,23,29,.97);
+    border-top: 1px solid var(--border);
+  }
+
+  .mobile-bar button {
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 13px;
+    background: var(--gold);
+    color: #291923;
+    font-weight: bold;
+    font-size: 15px;
+  }
+}
+</style>
 </head>
 
 <body>
-  <div class="page">
-    <header>
-      <div class="brand">LAGBEI</div>
-      <div class="tagline">A MORE BEAUTIFUL EVERYDAY</div>
-    </header>
+<div class="page">
 
-    <main>
-      <section class="intro">
-        <h1>Premium Bedsheet Collection</h1>
-        <p>আপনার পছন্দের ডিজাইন বেছে নিন। একাধিক ডিজাইনও অর্ডার করতে পারবেন।</p>
-        <p>Choose your favourite designs. You can select more than one.</p>
-        <div class="price-line">
-          ৳1,800 per set · প্রতি সেট ৳১,৮০০
+<header>
+  <div class="brand">LAGBEI</div>
+  <div class="tagline">A MORE BEAUTIFUL EVERYDAY</div>
+</header>
+
+<main>
+
+<section class="intro">
+  <h1>Premium Bedsheet Collection</h1>
+  <p>আপনার পছন্দের বেডশিট ডিজাইন বেছে নিন।</p>
+  <p>Choose the designs you want to order.</p>
+  <div class="price-pill">৳1,800 · প্রতি সেট / Per Set</div>
+</section>
+
+<section class="how-to">
+  <div class="how-to-title">How to order / অর্ডার করার নিয়ম</div>
+  <div class="steps">
+    <div class="step">
+      <strong>1. Choose</strong>
+      পছন্দের ডিজাইন বাছাই করুন।
+    </div>
+    <div class="step">
+      <strong>2. Review</strong>
+      আপনার বাছাই করা ডিজাইন দেখুন।
+    </div>
+    <div class="step">
+      <strong>3. Order</strong>
+      ঠিকানা দিয়ে অর্ডার করুন।
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <h2 class="section-heading">Choose Your Bedsheets</h2>
+  <p class="section-subtitle">
+    একটি বা একাধিক ডিজাইন বেছে নিতে পারেন। প্রতিটি ডিজাইন = ১ সেট।
+    <br>
+    Select one or more. Each selected design counts as one set.
+  </p>
+
+  <div class="design-grid" id="designGrid">
+
+    <label class="design-card">
+      <input type="checkbox" value="Design 01" data-image="design-1.jpg">
+      <div class="image-wrap">
+        <img class="design-image" src="design-1.jpg" alt="Bedsheet Design 01">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 01</span>
+          <span class="design-price">৳1,800</span>
         </div>
-      </section>
-
-      <section>
-        <h2 class="section-heading">Choose Your Designs</h2>
-        <p class="section-subtitle">
-          প্রতিটি নির্বাচিত ডিজাইন = ১ সেট বেডশিট। Select each design you want to order.
-        </p>
-
-        <div class="design-grid" id="designGrid">
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 01">
-            <img src="design-1.jpg" alt="Bedsheet Design 01">
-            <div class="design-info">
-              <span class="design-name">Design 01</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 02">
-            <img src="design-2.png" alt="Bedsheet Design 02">
-            <div class="design-info">
-              <span class="design-name">Design 02</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 03">
-            <img src="design-3.png" alt="Bedsheet Design 03">
-            <div class="design-info">
-              <span class="design-name">Design 03</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 04">
-            <img src="design-4.jpg" alt="Bedsheet Design 04">
-            <div class="design-info">
-              <span class="design-name">Design 04</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 05">
-            <img src="design-5.png" alt="Bedsheet Design 05">
-            <div class="design-info">
-              <span class="design-name">Design 05</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 06">
-            <img src="design-6.png" alt="Bedsheet Design 06">
-            <div class="design-info">
-              <span class="design-name">Design 06</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 07">
-            <img src="design-7.png" alt="Bedsheet Design 07">
-            <div class="design-info">
-              <span class="design-name">Design 07</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
-          <label class="design-card">
-            <input type="checkbox" name="design" value="Design 08">
-            <img src="design-8.png" alt="Bedsheet Design 08">
-            <div class="design-info">
-              <span class="design-name">Design 08</span>
-              <span class="choose-mark">✓</span>
-            </div>
-          </label>
-
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
         </div>
-      </section>
+      </div>
+    </label>
 
-      <section class="selection-summary" id="orderSummary">
-        <h3>Your Order Summary</h3>
-
-        <div class="summary-line">
-          <span>Selected designs / নির্বাচিত ডিজাইন</span>
-          <strong id="designCount">0</strong>
+    <label class="design-card">
+      <input type="checkbox" value="Design 02" data-image="design-2.png">
+      <div class="image-wrap">
+        <img class="design-image" src="design-2.png" alt="Bedsheet Design 02">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 02</span>
+          <span class="design-price">৳1,800</span>
         </div>
-
-        <div class="selected-list" id="selectedList">
-          No designs selected / কোনো ডিজাইন নির্বাচন করা হয়নি
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
         </div>
+      </div>
+    </label>
 
-        <div class="summary-line">
-          <span>Number of sets / মোট সেট</span>
-          <strong id="setCount">0</strong>
+    <label class="design-card">
+      <input type="checkbox" value="Design 03" data-image="design-3.png">
+      <div class="image-wrap">
+        <img class="design-image" src="design-3.jpg" alt="Bedsheet Design 03">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 03</span>
+          <span class="design-price">৳1,800</span>
         </div>
-
-        <div class="summary-line">
-          <span>Price / পণ্যের মূল্য</span>
-          <strong id="subtotal">৳0</strong>
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
         </div>
+      </div>
+    </label>
 
-        <div class="summary-line">
-          <span>Delivery charge / ডেলিভারি</span>
-          <strong id="delivery">৳80</strong>
+    <label class="design-card">
+      <input type="checkbox" value="Design 04" data-image="design-4.jpg">
+      <div class="image-wrap">
+        <img class="design-image" src="design-4.png" alt="Bedsheet Design 04">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 04</span>
+          <span class="design-price">৳1,800</span>
         </div>
-
-        <div class="summary-line summary-total">
-          <span>Total / সর্বমোট</span>
-          <strong id="total">৳0</strong>
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
         </div>
-      </section>
+      </div>
+    </label>
 
-      <section class="form-section" id="customerForm">
-        <h2>Place Your Order</h2>
-        <p>আপনার অর্ডার সম্পন্ন করতে নিচের তথ্যগুলো দিন।</p>
+    <label class="design-card">
+      <input type="checkbox" value="Design 05" data-image="design-5.png">
+      <div class="image-wrap">
+        <img class="design-image" src="design-5.png" alt="Bedsheet Design 05">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 05</span>
+          <span class="design-price">৳1,800</span>
+        </div>
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
+        </div>
+      </div>
+    </label>
 
-        <form id="orderForm">
-          <div class="field">
-            <label for="customerName">Full Name / আপনার নাম</label>
-            <input
-              type="text"
-              id="customerName"
-              name="name"
-              placeholder="Enter your full name"
-              required
-            >
-          </div>
+    <label class="design-card">
+      <input type="checkbox" value="Design 06" data-image="design-6.png">
+      <div class="image-wrap">
+        <img class="design-image" src="design-6.png" alt="Bedsheet Design 06">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 06</span>
+          <span class="design-price">৳1,800</span>
+        </div>
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
+        </div>
+      </div>
+    </label>
 
-          <div class="field">
-            <label for="customerPhone">Phone Number / মোবাইল নম্বর</label>
-            <input
-              type="tel"
-              id="customerPhone"
-              name="phone"
-              placeholder="01XXXXXXXXX"
-              inputmode="tel"
-              required
-            >
-          </div>
+    <label class="design-card">
+      <input type="checkbox" value="Design 07" data-image="design-7.png">
+      <div class="image-wrap">
+        <img class="design-image" src="design-7.png" alt="Bedsheet Design 07">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 07</span>
+          <span class="design-price">৳1,800</span>
+        </div>
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
+        </div>
+      </div>
+    </label>
 
-          <div class="field">
-            <label for="customerAddress">Full Delivery Address / সম্পূর্ণ ঠিকানা</label>
-            <textarea
-              id="customerAddress"
-              name="address"
-              placeholder="House, road, area, district..."
-              required
-            ></textarea>
-          </div>
+    <label class="design-card">
+      <input type="checkbox" value="Design 08" data-image="design-8.png">
+      <div class="image-wrap">
+        <img class="design-image" src="design-8.png" alt="Bedsheet Design 08">
+        <span class="selected-stamp">✓ SELECTED</span>
+      </div>
+      <div class="design-info">
+        <div class="design-title-row">
+          <span class="design-name">Design 08</span>
+          <span class="design-price">৳1,800</span>
+        </div>
+        <div class="select-button">
+          <span class="select-icon">+</span>
+          <span class="button-label">Select this design</span>
+        </div>
+      </div>
+    </label>
 
-          <div class="payment-note">
-            <strong>Payment / পেমেন্ট:</strong>
-            Cash on Delivery (COD). অর্ডার হাতে পেয়ে মূল্য পরিশোধ করবেন।
-          </div>
+  </div>
+</section>
 
-          <button type="submit" class="order-button" id="submitButton">
-            Confirm Order · অর্ডার নিশ্চিত করুন
-          </button>
+<section class="selection-section" id="mySelection">
+  <h2 class="selection-heading">Your Selected Bedsheets</h2>
+  <p class="selection-hint">
+    এখানে আপনার বাছাই করা সব ডিজাইন দেখতে পাবেন।
+    <br>
+    All the designs you choose will appear here.
+  </p>
 
-          <div class="message" id="orderMessage" role="status"></div>
-        </form>
-      </section>
-    </main>
-
-    <footer>
-      LAGBEI · Premium Bedsheet Collection
-    </footer>
+  <div id="emptySelection" class="empty-selection">
+    You have not selected any design yet.
+    <br>
+    এখনো কোনো ডিজাইন বাছাই করেননি।
   </div>
 
-  <div class="mobile-order-bar">
-    <button type="button" id="mobileOrderButton">
-      Place Your Order · অর্ডার করুন
+  <div id="selectedProducts" class="selected-products"></div>
+
+  <div class="bill">
+    <div class="bill-row">
+      <span>Number of sets / মোট সেট</span>
+      <strong id="setCount">0</strong>
+    </div>
+
+    <div class="bill-row">
+      <span>Product price / পণ্যের মূল্য</span>
+      <strong id="subtotal">৳0</strong>
+    </div>
+
+    <div class="bill-row">
+      <span>Delivery charge / ডেলিভারি</span>
+      <strong id="delivery">৳0</strong>
+    </div>
+
+    <div class="bill-row bill-total">
+      <span>Total to pay / সর্বমোট</span>
+      <strong id="total">৳0</strong>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="customerForm">
+  <h2>Delivery Information</h2>
+  <p class="form-intro">
+    অর্ডার সম্পন্ন করতে আপনার নাম, ফোন নম্বর ও ঠিকানা লিখুন।
+    <br>
+    Enter your details to place your order.
+  </p>
+
+  <form id="orderForm">
+
+    <div class="field">
+      <label for="customerName">1. Your Name / আপনার নাম</label>
+      <input
+        type="text"
+        id="customerName"
+        placeholder="Write your full name"
+        required
+      >
+    </div>
+
+    <div class="field">
+      <label for="customerPhone">2. Phone Number / মোবাইল নম্বর</label>
+      <input
+        type="tel"
+        id="customerPhone"
+        placeholder="01XXXXXXXXX"
+        inputmode="tel"
+        required
+      >
+    </div>
+
+    <div class="field">
+      <label for="customerAddress">3. Delivery Address / ডেলিভারি ঠিকানা</label>
+      <textarea
+        id="customerAddress"
+        placeholder="House, road, area, district..."
+        required
+      ></textarea>
+    </div>
+
+    <div class="payment-note">
+      <strong>Payment / পেমেন্ট:</strong>
+      Cash on Delivery. পণ্য হাতে পেয়ে টাকা পরিশোধ করবেন।
+    </div>
+
+    <button type="submit" class="order-button" id="submitButton">
+      CONFIRM MY ORDER · অর্ডার নিশ্চিত করুন
     </button>
-  </div>
 
-  <script>
-    // Keep your existing Google Apps Script deployment URL here.
-    const ORDER_URL =
-      "https://script.google.com/macros/s/AKfycbwjT0uooSzUkLHNIAgacN7KnxUl1I4x_zce55ptN13g1FwY4nLLvXM1haa8FbDU7rEhFA/exec";
+    <div id="orderMessage" class="message" role="status"></div>
+  </form>
+</section>
 
-    const PRICE_PER_SET = 1800;
-    const DELIVERY_CHARGE = 80;
+</main>
 
-    const designCheckboxes = document.querySelectorAll(
-      'input[name="design"]'
+<footer>
+  LAGBEI · Premium Bedsheet Collection
+</footer>
+
+</div>
+
+<div class="mobile-bar">
+  <button type="button" id="mobileOrderButton">
+    My Selection & Order · আমার অর্ডার
+  </button>
+</div>
+
+<script>
+const ORDER_URL =
+"https://script.google.com/macros/s/AKfycbwjT0uooSzUkLHNIAgacN7KnxUl1I4x_zce55ptN13g1FwY4nLLvXM1haa8FbDU7rEhFA/exec";
+
+const PRICE_PER_SET = 1800;
+const DELIVERY_CHARGE = 80;
+
+const checkboxes = document.querySelectorAll(
+  'input[type="checkbox"][value^="Design"]'
+);
+
+const selectedProducts = document.getElementById("selectedProducts");
+const emptySelection = document.getElementById("emptySelection");
+const setCount = document.getElementById("setCount");
+const subtotalElement = document.getElementById("subtotal");
+const deliveryElement = document.getElementById("delivery");
+const totalElement = document.getElementById("total");
+
+const submitButton = document.getElementById("submitButton");
+const orderMessage = document.getElementById("orderMessage");
+
+function money(amount) {
+  return "৳" + amount.toLocaleString("en-IN");
+}
+
+function getSelectedDesigns() {
+  return Array.from(checkboxes)
+    .filter(box => box.checked)
+    .map(box => ({
+      name: box.value,
+      image: box.dataset.image
+    }));
+}
+
+function updateSelection() {
+  const selected = getSelectedDesigns();
+  const count = selected.length;
+
+  const subtotal = count * PRICE_PER_SET;
+  const delivery = count > 0 ? DELIVERY_CHARGE : 0;
+  const total = subtotal + delivery;
+
+  // Update selected appearance on product cards.
+  document.querySelectorAll(".design-card").forEach(card => {
+    const checkbox = card.querySelector("input");
+    const isSelected = checkbox.checked;
+
+    card.classList.toggle("selected", isSelected);
+
+    const label = card.querySelector(".button-label");
+    const icon = card.querySelector(".select-icon");
+
+    if (isSelected) {
+      label.textContent = "Selected · বাছাই হয়েছে";
+      icon.textContent = "✓";
+    } else {
+      label.textContent = "Select this design";
+      icon.textContent = "+";
+    }
+  });
+
+  // Display the actual images of all selected designs.
+  selectedProducts.innerHTML = "";
+
+  emptySelection.style.display = count === 0 ? "block" : "none";
+
+  selected.forEach(item => {
+    const product = document.createElement("div");
+    product.className = "selected-product";
+
+    const image = document.createElement("img");
+    image.src = item.image;
+    image.alt = item.name;
+
+    const info = document.createElement("div");
+    info.className = "selected-product-info";
+
+    const name = document.createElement("strong");
+    name.textContent = item.name;
+
+    const price = document.createElement("span");
+    price.textContent = "1 set · " + money(PRICE_PER_SET);
+
+    info.appendChild(name);
+    info.appendChild(price);
+
+    const remove = document.createElement("button");
+    remove.type = "button";
+    remove.className = "remove-button";
+    remove.textContent = "Remove";
+    remove.setAttribute("aria-label", "Remove " + item.name);
+
+    remove.addEventListener("click", () => {
+      const checkbox = Array.from(checkboxes)
+        .find(box => box.value === item.name);
+
+      if (checkbox) {
+        checkbox.checked = false;
+        updateSelection();
+      }
+    });
+
+    product.appendChild(image);
+    product.appendChild(info);
+    product.appendChild(remove);
+
+    selectedProducts.appendChild(product);
+  });
+
+  setCount.textContent = count;
+  subtotalElement.textContent = money(subtotal);
+  deliveryElement.textContent = money(delivery);
+  totalElement.textContent = money(total);
+}
+
+checkboxes.forEach(box => {
+  box.addEventListener("change", updateSelection);
+});
+
+updateSelection();
+
+document.getElementById("mobileOrderButton").addEventListener("click", () => {
+  document.getElementById("mySelection").scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+});
+
+function showMessage(message, type) {
+  orderMessage.textContent = message;
+  orderMessage.className = "message " + type;
+  orderMessage.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+document.getElementById("orderForm").addEventListener("submit", async event => {
+  event.preventDefault();
+
+  const selected = getSelectedDesigns();
+
+  if (selected.length === 0) {
+    showMessage(
+      "Please choose at least one bedsheet design first. / প্রথমে অন্তত একটি ডিজাইন বেছে নিন।",
+      "error"
     );
 
-    const designCards = document.querySelectorAll(".design-card");
+    document.getElementById("collection").scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+    return;
+  }
 
-    const designCountElement = document.getElementById("designCount");
-    const setCountElement = document.getElementById("setCount");
-    const selectedListElement = document.getElementById("selectedList");
-    const subtotalElement = document.getElementById("subtotal");
-    const deliveryElement = document.getElementById("delivery");
-    const totalElement = document.getElementById("total");
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const address = document.getElementById("customerAddress").value.trim();
 
-    const orderForm = document.getElementById("orderForm");
-    const submitButton = document.getElementById("submitButton");
-    const orderMessage = document.getElementById("orderMessage");
+  if (!name || !phone || !address) {
+    showMessage(
+      "Please complete all delivery information. / অনুগ্রহ করে সব তথ্য পূরণ করুন।",
+      "error"
+    );
+    return;
+  }
 
-    function getSelectedDesigns() {
-      return Array.from(designCheckboxes)
-        .filter((checkbox) => checkbox.checked)
-        .map((checkbox) => checkbox.value);
+  const numberOfSets = selected.length;
+  const selectedNames = selected.map(item => item.name);
+
+  const subtotal = numberOfSets * PRICE_PER_SET;
+  const delivery = DELIVERY_CHARGE;
+  const total = subtotal + delivery;
+
+  const orderData = {
+    name: name,
+    phone: phone,
+    address: address,
+
+    // Design details for the Google Sheet.
+    design: selectedNames.join(", "),
+    designName: selectedNames.join(", "),
+    designs: selectedNames,
+
+    // One selected design automatically equals one set.
+    qty: numberOfSets,
+    numberOfSets: numberOfSets,
+
+    pricePerSet: PRICE_PER_SET,
+    subtotal: subtotal,
+    delivery: delivery,
+    total: total,
+    payment: "Cash on delivery"
+  };
+
+  submitButton.disabled = true;
+  submitButton.textContent = "Submitting order...";
+
+  orderMessage.className = "message";
+  orderMessage.textContent = "";
+
+  try {
+    const response = await fetch(ORDER_URL, {
+      method: "POST",
+      redirect: "follow",
+      headers: {
+        "Content-Type": "text/plain;charset=utf-8"
+      },
+      body: JSON.stringify(orderData)
+    });
+
+    const result = await response.json();
+
+    if (!response.ok || !result.ok || !result.order) {
+      throw new Error(
+        result.message || "Order could not be confirmed."
+      );
     }
 
-    function updateSummary() {
-      const selectedDesigns = getSelectedDesigns();
-
-      // Every selected design automatically counts as one set.
-      const numberOfSets = selectedDesigns.length;
-
-      const subtotal = numberOfSets * PRICE_PER_SET;
-
-      // Delivery is charged once per order.
-      const delivery = numberOfSets > 0 ? DELIVERY_CHARGE : 0;
-
-      const total = subtotal + delivery;
-
-      designCountElement.textContent = numberOfSets;
-      setCountElement.textContent = numberOfSets;
-
-      selectedListElement.textContent = numberOfSets > 0
-        ? selectedDesigns.join(", ")
-        : "No designs selected / কোনো ডিজাইন নির্বাচন করা হয়নি";
-
-      subtotalElement.textContent = "৳" + subtotal.toLocaleString("en-IN");
-      deliveryElement.textContent = "৳" + delivery.toLocaleString("en-IN");
-      totalElement.textContent = "৳" + total.toLocaleString("en-IN");
-
-      designCards.forEach((card) => {
-        const checkbox = card.querySelector('input[name="design"]');
-        card.classList.toggle("selected", checkbox.checked);
+    if (typeof fbq === "function") {
+      fbq("track", "Lead", {
+        content_name: "Lagbei Bedsheet Order",
+        content_type: "product",
+        num_items: numberOfSets,
+        value: total,
+        currency: "BDT"
       });
     }
 
-    designCheckboxes.forEach((checkbox) => {
-      checkbox.addEventListener("change", updateSummary);
+    showMessage(
+      "ORDER CONFIRMED! Order number: " + result.order +
+      ". Designs: " + selectedNames.join(", ") +
+      ". Sets: " + numberOfSets +
+      ". Total: " + money(total) +
+      ". We will contact you soon. ধন্যবাদ!",
+      "success"
+    );
+
+    document.getElementById("orderForm").reset();
+
+    checkboxes.forEach(box => {
+      box.checked = false;
     });
 
-    updateSummary();
+    updateSelection();
 
-    document.getElementById("mobileOrderButton").addEventListener("click", () => {
-      document.getElementById("customerForm").scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-      });
-    });
+  } catch (error) {
+    console.error(error);
 
-    function showMessage(message, type) {
-      orderMessage.textContent = message;
-      orderMessage.className = "message " + type;
-      orderMessage.scrollIntoView({
-        behavior: "smooth",
-        block: "center"
-      });
-    }
+    showMessage(
+      "We could not confirm your order. Please try again. / অর্ডার সম্পন্ন হয়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
+      "error"
+    );
 
-    orderForm.addEventListener("submit", async function(event) {
-      event.preventDefault();
-
-      const selectedDesigns = getSelectedDesigns();
-
-      if (selectedDesigns.length === 0) {
-        showMessage(
-          "Please select at least one bedsheet design. / অনুগ্রহ করে অন্তত একটি ডিজাইন নির্বাচন করুন।",
-          "error"
-        );
-
-        document.getElementById("designGrid").scrollIntoView({
-          behavior: "smooth",
-          block: "center"
-        });
-        return;
-      }
-
-      const name = document.getElementById("customerName").value.trim();
-      const phone = document.getElementById("customerPhone").value.trim();
-      const address = document.getElementById("customerAddress").value.trim();
-
-      if (!name || !phone || !address) {
-        showMessage(
-          "Please complete all customer details. / অনুগ্রহ করে সব তথ্য পূরণ করুন।",
-          "error"
-        );
-        return;
-      }
-
-      const numberOfSets = selectedDesigns.length;
-      const subtotal = numberOfSets * PRICE_PER_SET;
-      const delivery = DELIVERY_CHARGE;
-      const total = subtotal + delivery;
-
-      /*
-        Both "design" and "designs" are sent:
-        - design: comma-separated names for compatibility with an older sheet script
-        - designs: array containing every selected design
-      */
-      const orderData = {
-        name: name,
-        phone: phone,
-        address: address,
-
-        design: selectedDesigns.join(", "),
-        designName: selectedDesigns.join(", "),
-        designs: selectedDesigns,
-
-        qty: numberOfSets,
-        numberOfSets: numberOfSets,
-
-        pricePerSet: PRICE_PER_SET,
-        subtotal: subtotal,
-        delivery: delivery,
-        total: total,
-
-        payment: "Cash on delivery"
-      };
-
-      submitButton.disabled = true;
-      submitButton.textContent = "Submitting... / পাঠানো হচ্ছে";
-      orderMessage.className = "message";
-      orderMessage.textContent = "";
-
-      try {
-        const response = await fetch(ORDER_URL, {
-          method: "POST",
-          redirect: "follow",
-          headers: {
-            "Content-Type": "text/plain;charset=utf-8"
-          },
-          body: JSON.stringify(orderData)
-        });
-
-        const result = await response.json();
-
-        if (!response.ok || !result.ok || !result.order) {
-          throw new Error(
-            result.message || "The order could not be confirmed."
-          );
-        }
-
-        if (typeof fbq === "function") {
-          fbq("track", "Lead", {
-            content_name: "Lagbei Bedsheet Order",
-            content_type: "product",
-            num_items: numberOfSets,
-            value: total,
-            currency: "BDT"
-          });
-        }
-
-        showMessage(
-          "Thank you! Your order has been received. " +
-          "Order Number: " + result.order +
-          " | Designs: " + selectedDesigns.join(", ") +
-          " | Sets: " + numberOfSets +
-          " | Total: ৳" + total.toLocaleString("en-IN") +
-          ". We will contact you soon. ধন্যবাদ!",
-          "success"
-        );
-
-        orderForm.reset();
-        designCheckboxes.forEach((checkbox) => {
-          checkbox.checked = false;
-        });
-        updateSummary();
-
-      } catch (error) {
-        console.error("Order submission error:", error);
-
-        showMessage(
-          "Your order could not be confirmed. Please try again or contact us. " +
-          "অর্ডার সম্পন্ন হয়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
-          "error"
-        );
-
-      } finally {
-        submitButton.disabled = false;
-        submitButton.textContent =
-          "Confirm Order · অর্ডার নিশ্চিত করুন";
-      }
-    });
-  </script>
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent =
+      "CONFIRM MY ORDER · অর্ডার নিশ্চিত করুন";
+  }
+});
+</script>
 </body>
 </html>
