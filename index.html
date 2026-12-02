@@ -27,549 +27,219 @@ src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"/>
 
 <style>
 :root {
-  --bg: #21171d;
-  --panel: #30212a;
-  --panel2: #3b2933;
-  --gold: #d5ad70;
-  --gold-light: #ead4ad;
-  --text: #f0e4d5;
-  --muted: #c3b0a6;
-  --border: #654653;
-  --danger: #e6a49b;
+  --bg:#21171d;
+  --panel:#30212a;
+  --panel2:#3b2933;
+  --gold:#d5ad70;
+  --gold-light:#ead4ad;
+  --text:#f0e4d5;
+  --muted:#c3b0a6;
+  --border:#654653;
+  --danger:#e6a49b;
 }
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html { scroll-behavior: smooth; }
-
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
 body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.55;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.55;
 }
-
-button, input, textarea { font: inherit; }
-
-.page {
-  width: min(100% - 28px, 900px);
-  margin: auto;
-}
-
+button,input,textarea {font:inherit}
+.page {width:min(100% - 28px,900px);margin:auto}
 header {
-  text-align: center;
-  padding: 28px 10px 23px;
-  border-bottom: 1px solid var(--border);
+  text-align:center;padding:28px 10px 23px;
+  border-bottom:1px solid var(--border);
 }
-
 .brand {
-  color: var(--gold);
-  font-family: Georgia, serif;
-  font-size: clamp(38px, 8vw, 55px);
-  letter-spacing: 5px;
-  font-weight: normal;
+  color:var(--gold);font-family:Georgia,serif;
+  font-size:clamp(38px,8vw,55px);
+  letter-spacing:5px;font-weight:normal;
 }
-
-.tagline {
-  color: var(--muted);
-  font-size: 12px;
-  letter-spacing: 2px;
-}
-
-.intro {
-  text-align: center;
-  padding: 28px 8px 22px;
-}
-
+.tagline {color:var(--muted);font-size:12px;letter-spacing:2px}
+.intro {text-align:center;padding:28px 8px 22px}
 .intro h1 {
-  color: var(--gold-light);
-  font-family: Georgia, serif;
-  font-size: clamp(24px, 5vw, 34px);
-  font-weight: normal;
-  line-height: 1.3;
+  color:var(--gold-light);font-family:Georgia,serif;
+  font-size:clamp(24px,5vw,34px);font-weight:normal;line-height:1.3;
 }
-
-.intro p {
-  color: var(--muted);
-  font-size: 14px;
-  margin-top: 8px;
-}
-
+.intro p {color:var(--muted);font-size:14px;margin-top:8px}
 .price-pill {
-  display: inline-block;
-  margin-top: 15px;
-  padding: 9px 17px;
-  border: 1px solid var(--gold);
-  border-radius: 4px;
-  color: var(--gold-light);
-  font-weight: bold;
-  font-size: 15px;
+  display:inline-block;margin-top:15px;padding:9px 17px;
+  border:1px solid var(--gold);border-radius:4px;
+  color:var(--gold-light);font-weight:bold;font-size:15px;
 }
-
 .how-to {
-  margin: 10px 0 24px;
-  padding: 15px;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 7px;
+  margin:10px 0 24px;padding:15px;background:var(--panel);
+  border:1px solid var(--border);border-radius:7px;
 }
-
-.how-to-title {
-  color: var(--gold-light);
-  font-weight: bold;
-  margin-bottom: 9px;
-}
-
-.steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-}
-
-.step {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.step strong {
-  display: block;
-  color: var(--gold);
-  font-size: 14px;
-  margin-bottom: 3px;
-}
-
+.how-to-title {color:var(--gold-light);font-weight:bold;margin-bottom:9px}
+.steps {display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.step {color:var(--muted);font-size:12px}
+.step strong {display:block;color:var(--gold);font-size:14px;margin-bottom:3px}
 .section-heading {
-  color: var(--gold-light);
-  font-family: Georgia, serif;
-  font-size: 25px;
-  font-weight: normal;
-  margin-bottom: 4px;
+  color:var(--gold-light);font-family:Georgia,serif;
+  font-size:25px;font-weight:normal;margin-bottom:4px;
 }
-
-.section-subtitle {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 16px;
-}
-
-.design-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
-}
-
+.section-subtitle {color:var(--muted);font-size:13px;margin-bottom:16px}
+.design-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
 .design-card {
-  position: relative;
-  display: block;
-  overflow: hidden;
-  border: 2px solid var(--border);
-  border-radius: 8px;
-  background: var(--panel);
-  cursor: pointer;
+  position:relative;display:block;overflow:hidden;
+  border:2px solid var(--border);border-radius:8px;
+  background:var(--panel);cursor:pointer;
 }
-
-.design-card.selected {
-  border-color: var(--gold);
-  background: var(--panel2);
-}
-
+.design-card.selected {border-color:var(--gold);background:var(--panel2)}
 .design-card input {
-  position: absolute;
-  opacity: 0;
-  width: 1px;
-  height: 1px;
+  position:absolute;opacity:0;width:1px;height:1px;
 }
-
-.image-wrap {
-  position: relative;
-  background: #49343e;
-}
-
+.image-wrap {position:relative;background:#49343e}
 .design-image {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  display: block;
-  object-fit: cover;
+  width:100%;aspect-ratio:4/5;display:block;object-fit:cover;
 }
-
 .selected-stamp {
-  display: none;
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  padding: 7px 10px;
-  border-radius: 4px;
-  background: var(--gold);
-  color: #291923;
-  font-weight: bold;
-  font-size: 12px;
+  display:none;position:absolute;top:10px;left:10px;
+  padding:7px 10px;border-radius:4px;
+  background:var(--gold);color:#291923;font-weight:bold;font-size:12px;
 }
-
-.design-card.selected .selected-stamp {
-  display: block;
-}
-
-.design-info {
-  padding: 12px;
-}
-
+.design-card.selected .selected-stamp {display:block}
+.design-info {padding:12px}
 .design-title-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
 }
-
-.design-name {
-  color: var(--text);
-  font-size: 15px;
-  font-weight: bold;
-}
-
-.design-price {
-  color: var(--gold-light);
-  font-size: 13px;
-  white-space: nowrap;
-}
-
+.design-name {color:var(--text);font-size:15px;font-weight:bold}
+.design-price {color:var(--gold-light);font-size:13px;white-space:nowrap}
 .select-button {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 7px;
-  width: 100%;
-  margin-top: 11px;
-  padding: 10px 8px;
-  border: 1px solid var(--gold);
-  border-radius: 5px;
-  color: var(--gold-light);
-  background: transparent;
-  font-size: 13px;
-  font-weight: bold;
+  display:flex;justify-content:center;align-items:center;gap:7px;
+  width:100%;margin-top:11px;padding:10px 8px;
+  border:1px solid var(--gold);border-radius:5px;
+  color:var(--gold-light);background:transparent;
+  font-size:13px;font-weight:bold;
 }
-
-.design-card.selected .select-button {
-  background: var(--gold);
-  color: #291923;
-}
-
+.design-card.selected .select-button {background:var(--gold);color:#291923}
 .select-icon {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  width: 19px;
-  height: 19px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  font-size: 12px;
+  display:inline-flex;justify-content:center;align-items:center;
+  width:19px;height:19px;border:1px solid currentColor;
+  border-radius:50%;font-size:12px;
 }
-
 .selection-section {
-  margin-top: 28px;
-  padding: 18px;
-  border: 2px solid var(--gold);
-  border-radius: 8px;
-  background: var(--panel);
-  scroll-margin-top: 15px;
+  margin-top:28px;padding:18px;border:2px solid var(--gold);
+  border-radius:8px;background:var(--panel);scroll-margin-top:15px;
 }
-
 .selection-heading {
-  color: var(--gold-light);
-  font-family: Georgia, serif;
-  font-size: 23px;
-  font-weight: normal;
+  color:var(--gold-light);font-family:Georgia,serif;
+  font-size:23px;font-weight:normal;
 }
-
-.selection-hint {
-  color: var(--muted);
-  font-size: 13px;
-  margin: 4px 0 15px;
-}
-
+.selection-hint {color:var(--muted);font-size:13px;margin:4px 0 15px}
 .empty-selection {
-  padding: 20px 10px;
-  text-align: center;
-  border: 1px dashed var(--border);
-  border-radius: 6px;
-  color: var(--muted);
-  font-size: 14px;
+  padding:20px 10px;text-align:center;
+  border:1px dashed var(--border);border-radius:6px;
+  color:var(--muted);font-size:14px;
 }
-
-.selected-products {
-  display: grid;
-  gap: 12px;
-}
-
+.selected-products {display:grid;gap:12px}
 .selected-product {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px;
-  background: var(--panel2);
-  border: 1px solid var(--border);
-  border-radius: 6px;
+  display:flex;align-items:center;gap:12px;padding:10px;
+  background:var(--panel2);border:1px solid var(--border);border-radius:6px;
 }
-
 .selected-product img {
-  width: 75px;
-  height: 88px;
-  object-fit: cover;
-  border-radius: 4px;
-  flex-shrink: 0;
+  width:75px;height:88px;object-fit:cover;border-radius:4px;flex-shrink:0;
 }
-
-.selected-product-info {
-  flex: 1;
-  min-width: 0;
-}
-
-.selected-product-info strong {
-  display: block;
-  color: var(--text);
-  font-size: 14px;
-}
-
-.selected-product-info .unit-price {
-  display: block;
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 2px;
-}
-
-.quantity-controls {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  margin-top: 9px;
-}
-
+.selected-product-info {flex:1;min-width:0}
+.selected-product-info strong {display:block;color:var(--text);font-size:14px}
+.unit-price {display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.quantity-controls {display:flex;align-items:center;gap:9px;margin-top:9px}
 .quantity-button {
-  width: 32px;
-  height: 32px;
-  border: 1px solid var(--gold);
-  border-radius: 5px;
-  background: transparent;
-  color: var(--gold-light);
-  font-size: 20px;
-  line-height: 1;
-  cursor: pointer;
+  width:32px;height:32px;border:1px solid var(--gold);
+  border-radius:5px;background:transparent;color:var(--gold-light);
+  font-size:20px;line-height:1;cursor:pointer;
 }
-
 .quantity-number {
-  min-width: 22px;
-  text-align: center;
-  color: var(--text);
-  font-weight: bold;
-  font-size: 16px;
+  min-width:22px;text-align:center;color:var(--text);
+  font-weight:bold;font-size:16px;
 }
-
-.quantity-total {
-  display: block;
-  color: var(--gold-light);
-  font-size: 13px;
-  margin-top: 5px;
-}
-
+.quantity-total {display:block;color:var(--gold-light);font-size:13px;margin-top:5px}
 .remove-button {
-  padding: 8px 10px;
-  border: 1px solid var(--danger);
-  border-radius: 4px;
-  background: transparent;
-  color: var(--danger);
-  font-size: 12px;
-  cursor: pointer;
-  flex-shrink: 0;
+  padding:8px 10px;border:1px solid var(--danger);
+  border-radius:4px;background:transparent;color:var(--danger);
+  font-size:12px;cursor:pointer;flex-shrink:0;
 }
-
-.bill {
-  margin-top: 17px;
-  padding-top: 13px;
-  border-top: 1px solid var(--border);
-}
-
+.bill {margin-top:17px;padding-top:13px;border-top:1px solid var(--border)}
 .bill-row {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 6px 0;
-  color: var(--muted);
-  font-size: 14px;
+  display:flex;justify-content:space-between;gap:10px;
+  padding:6px 0;color:var(--muted);font-size:14px;
 }
-
-.bill-row strong {
-  color: var(--text);
-  text-align: right;
-}
-
-.bill-total {
-  margin-top: 8px;
-  padding-top: 13px;
-  border-top: 1px solid var(--border);
-  font-size: 17px;
-}
-
-.bill-total strong {
-  color: var(--gold);
-  font-size: 22px;
-}
-
-.form-section {
-  margin: 30px 0 45px;
-  scroll-margin-top: 15px;
-}
-
+.bill-row strong {color:var(--text);text-align:right}
+.bill-total {margin-top:8px;padding-top:13px;border-top:1px solid var(--border);font-size:17px}
+.bill-total strong {color:var(--gold);font-size:22px}
+.form-section {margin:30px 0 45px;scroll-margin-top:15px}
 .form-section h2 {
-  color: var(--gold-light);
-  font-family: Georgia, serif;
-  font-weight: normal;
-  font-size: 26px;
+  color:var(--gold-light);font-family:Georgia,serif;
+  font-weight:normal;font-size:26px;
 }
-
-.form-intro {
-  color: var(--muted);
-  font-size: 13px;
-  margin: 4px 0 18px;
-}
-
-.field {
-  margin-bottom: 16px;
-}
-
+.form-intro {color:var(--muted);font-size:13px;margin:4px 0 18px}
+.field {margin-bottom:16px}
 .field label {
-  display: block;
-  color: var(--text);
-  font-size: 14px;
-  font-weight: bold;
-  margin-bottom: 7px;
+  display:block;color:var(--text);font-size:14px;
+  font-weight:bold;margin-bottom:7px;
 }
-
-.field input,
-.field textarea {
-  width: 100%;
-  padding: 14px;
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  background: var(--panel);
-  color: var(--text);
-  font-size: 15px;
-  outline: none;
+.field input,.field textarea {
+  width:100%;padding:14px;border:1px solid var(--border);
+  border-radius:5px;background:var(--panel);color:var(--text);
+  font-size:15px;outline:none;
 }
-
-.field input:focus,
-.field textarea:focus {
-  border-color: var(--gold);
-}
-
-.field input::placeholder,
-.field textarea::placeholder {
-  color: #a9949c;
-}
-
-.field textarea {
-  min-height: 90px;
-  resize: vertical;
-}
-
+.field input:focus,.field textarea:focus {border-color:var(--gold)}
+.field input::placeholder,.field textarea::placeholder {color:#a9949c}
+.field textarea {min-height:90px;resize:vertical}
 .payment-note {
-  padding: 13px;
-  margin: 18px 0;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  color: var(--muted);
-  font-size: 13px;
+  padding:13px;margin:18px 0;background:var(--panel);
+  border:1px solid var(--border);border-radius:5px;
+  color:var(--muted);font-size:13px;
 }
-
-.payment-note strong {
-  color: var(--gold-light);
-}
-
+.payment-note strong {color:var(--gold-light)}
 .order-button {
-  width: 100%;
-  padding: 16px;
-  border: none;
-  border-radius: 5px;
-  background: var(--gold);
-  color: #291923;
-  font-weight: bold;
-  font-size: 16px;
-  cursor: pointer;
+  width:100%;padding:16px;border:none;border-radius:5px;
+  background:var(--gold);color:#291923;font-weight:bold;font-size:16px;
+  cursor:pointer;
 }
-
-.order-button:disabled {
-  opacity: .6;
-  cursor: wait;
-}
-
+.order-button:disabled {opacity:.6;cursor:wait}
 .message {
-  display: none;
-  margin-top: 16px;
-  padding: 15px;
-  border-radius: 5px;
-  font-size: 14px;
-  overflow-wrap: anywhere;
+  display:none;margin-top:16px;padding:15px;border-radius:5px;
+  font-size:14px;overflow-wrap:anywhere;
 }
-
 .message.success {
-  display: block;
-  background: var(--panel2);
-  border: 1px solid var(--gold);
-  color: var(--gold-light);
+  display:block;background:var(--panel2);
+  border:1px solid var(--gold);color:var(--gold-light);
 }
-
 .message.error {
-  display: block;
-  background: #40252b;
-  border: 1px solid var(--danger);
-  color: var(--danger);
+  display:block;background:#40252b;
+  border:1px solid var(--danger);color:var(--danger);
 }
-
 footer {
-  padding: 23px 10px 35px;
-  text-align: center;
-  color: var(--muted);
-  font-size: 12px;
-  border-top: 1px solid var(--border);
+  padding:23px 10px 35px;text-align:center;
+  color:var(--muted);font-size:12px;border-top:1px solid var(--border);
 }
-
-.mobile-bar { display: none; }
-
-@media(max-width: 520px) {
-  .page { width: min(100% - 20px, 900px); }
-  header { padding-top: 23px; }
-  .steps { gap: 7px; }
-  .step { font-size: 11px; }
-  .design-grid { gap: 9px; }
-  .design-info { padding: 9px; }
-  .design-name { font-size: 13px; }
-  .design-price { font-size: 11px; }
-  .select-button { padding: 9px 4px; font-size: 12px; }
-  .selection-section { padding: 13px; }
-  .selected-product { gap: 9px; }
-  .selected-product img { width: 58px; height: 70px; }
-  .quantity-controls { gap: 6px; }
-  .quantity-button { width: 30px; height: 30px; }
-  .remove-button { padding: 7px; font-size: 11px; }
-
+.mobile-bar {display:none}
+@media(max-width:520px) {
+  .page {width:min(100% - 20px,900px)}
+  header {padding-top:23px}
+  .steps {gap:7px}
+  .step {font-size:11px}
+  .design-grid {gap:9px}
+  .design-info {padding:9px}
+  .design-name {font-size:13px}
+  .design-price {font-size:11px}
+  .select-button {padding:9px 4px;font-size:12px}
+  .selection-section {padding:13px}
+  .selected-product {gap:9px}
+  .selected-product img {width:58px;height:70px}
+  .quantity-controls {gap:6px}
+  .quantity-button {width:30px;height:30px}
+  .remove-button {padding:7px;font-size:11px}
   .mobile-bar {
-    display: block;
-    position: sticky;
-    bottom: 0;
-    z-index: 10;
-    padding: 10px;
-    background: rgba(33,23,29,.97);
-    border-top: 1px solid var(--border);
+    display:block;position:sticky;bottom:0;z-index:10;padding:10px;
+    background:rgba(33,23,29,.97);border-top:1px solid var(--border);
   }
-
   .mobile-bar button {
-    width: 100%;
-    border: none;
-    border-radius: 5px;
-    padding: 13px;
-    background: var(--gold);
-    color: #291923;
-    font-weight: bold;
-    font-size: 15px;
+    width:100%;border:none;border-radius:5px;padding:13px;
+    background:var(--gold);color:#291923;font-weight:bold;font-size:15px;
   }
 }
 </style>
@@ -584,7 +254,6 @@ footer {
 </header>
 
 <main>
-
 <section class="intro">
   <h1>Premium Bedsheet Collection</h1>
   <p>আপনার পছন্দের বেডশিট ডিজাইন বেছে নিন।</p>
@@ -595,18 +264,9 @@ footer {
 <section class="how-to">
   <div class="how-to-title">How to order / অর্ডার করার নিয়ম</div>
   <div class="steps">
-    <div class="step">
-      <strong>1. Choose</strong>
-      পছন্দের ডিজাইন বাছাই করুন।
-    </div>
-    <div class="step">
-      <strong>2. Set quantity</strong>
-      প্রতিটি ডিজাইনের সেটের সংখ্যা ঠিক করুন।
-    </div>
-    <div class="step">
-      <strong>3. Order</strong>
-      ঠিকানা দিয়ে অর্ডার করুন।
-    </div>
+    <div class="step"><strong>1. Choose</strong>পছন্দের ডিজাইন বাছাই করুন।</div>
+    <div class="step"><strong>2. Set quantity</strong>প্রতিটি ডিজাইনের সেটের সংখ্যা ঠিক করুন।</div>
+    <div class="step"><strong>3. Order</strong>ঠিকানা দিয়ে অর্ডার করুন।</div>
   </div>
 </section>
 
@@ -621,7 +281,7 @@ footer {
   <div class="design-grid" id="designGrid">
 
     <label class="design-card">
-      <input type="checkbox" value="Design 01" data-image="design-1.jpg">
+      <input type="checkbox" value="Design 01" data-number="1" data-image="design-1.jpg">
       <div class="image-wrap">
         <img class="design-image" src="design-1.jpg" alt="Bedsheet Design 01">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -631,15 +291,12 @@ footer {
           <span class="design-name">Design 01</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 02" data-image="design-2.png">
+      <input type="checkbox" value="Design 02" data-number="2" data-image="design-2.png">
       <div class="image-wrap">
         <img class="design-image" src="design-2.png" alt="Bedsheet Design 02">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -649,15 +306,12 @@ footer {
           <span class="design-name">Design 02</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 03" data-image="design-3.png">
+      <input type="checkbox" value="Design 03" data-number="3" data-image="design-3.jpg">
       <div class="image-wrap">
         <img class="design-image" src="design-3.jpg" alt="Bedsheet Design 03">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -667,15 +321,12 @@ footer {
           <span class="design-name">Design 03</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 04" data-image="design-4.jpg">
+      <input type="checkbox" value="Design 04" data-number="4" data-image="design-4.png">
       <div class="image-wrap">
         <img class="design-image" src="design-4.png" alt="Bedsheet Design 04">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -685,15 +336,12 @@ footer {
           <span class="design-name">Design 04</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 05" data-image="design-5.png">
+      <input type="checkbox" value="Design 05" data-number="5" data-image="design-5.png">
       <div class="image-wrap">
         <img class="design-image" src="design-5.png" alt="Bedsheet Design 05">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -703,15 +351,12 @@ footer {
           <span class="design-name">Design 05</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 06" data-image="design-6.png">
+      <input type="checkbox" value="Design 06" data-number="6" data-image="design-6.png">
       <div class="image-wrap">
         <img class="design-image" src="design-6.png" alt="Bedsheet Design 06">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -721,15 +366,12 @@ footer {
           <span class="design-name">Design 06</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 07" data-image="design-7.png">
+      <input type="checkbox" value="Design 07" data-number="7" data-image="design-7.png">
       <div class="image-wrap">
         <img class="design-image" src="design-7.png" alt="Bedsheet Design 07">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -739,15 +381,12 @@ footer {
           <span class="design-name">Design 07</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
     <label class="design-card">
-      <input type="checkbox" value="Design 08" data-image="design-8.png">
+      <input type="checkbox" value="Design 08" data-number="8" data-image="design-8.png">
       <div class="image-wrap">
         <img class="design-image" src="design-8.png" alt="Bedsheet Design 08">
         <span class="selected-stamp">✓ SELECTED</span>
@@ -757,10 +396,7 @@ footer {
           <span class="design-name">Design 08</span>
           <span class="design-price">৳1,800</span>
         </div>
-        <div class="select-button">
-          <span class="select-icon">+</span>
-          <span class="button-label">Select this design</span>
-        </div>
+        <div class="select-button"><span class="select-icon">+</span><span class="button-label">Select this design</span></div>
       </div>
     </label>
 
@@ -774,35 +410,16 @@ footer {
     <br>
     See your selected designs and change the quantity using + or −.
   </p>
-
   <div id="emptySelection" class="empty-selection">
     You have not selected any design yet.
-    <br>
-    এখনো কোনো ডিজাইন বাছাই করেননি।
+    <br>এখনো কোনো ডিজাইন বাছাই করেননি।
   </div>
-
   <div id="selectedProducts" class="selected-products"></div>
-
   <div class="bill">
-    <div class="bill-row">
-      <span>Total number of sets / মোট সেট</span>
-      <strong id="setCount">0</strong>
-    </div>
-
-    <div class="bill-row">
-      <span>Product price / পণ্যের মূল্য</span>
-      <strong id="subtotal">৳0</strong>
-    </div>
-
-    <div class="bill-row">
-      <span>Delivery charge / ডেলিভারি</span>
-      <strong id="delivery">৳0</strong>
-    </div>
-
-    <div class="bill-row bill-total">
-      <span>Total to pay / সর্বমোট</span>
-      <strong id="total">৳0</strong>
-    </div>
+    <div class="bill-row"><span>Total number of sets / মোট সেট</span><strong id="setCount">0</strong></div>
+    <div class="bill-row"><span>Product price / পণ্যের মূল্য</span><strong id="subtotal">৳0</strong></div>
+    <div class="bill-row"><span>Delivery charge / ডেলিভারি</span><strong id="delivery">৳0</strong></div>
+    <div class="bill-row bill-total"><span>Total to pay / সর্বমোট</span><strong id="total">৳0</strong></div>
   </div>
 </section>
 
@@ -810,67 +427,52 @@ footer {
   <h2>Delivery Information</h2>
   <p class="form-intro">
     অর্ডার সম্পন্ন করতে আপনার নাম, ফোন নম্বর ও ঠিকানা লিখুন।
-    <br>
-    Enter your details to place your order.
+    <br>Enter your details to place your order.
   </p>
 
   <form id="orderForm">
     <div class="field">
       <label for="customerName">1. Your Name / আপনার নাম</label>
-      <input type="text" id="customerName"
-        placeholder="Write your full name" required>
+      <input type="text" id="customerName" placeholder="Write your full name" required>
     </div>
-
     <div class="field">
       <label for="customerPhone">2. Phone Number / মোবাইল নম্বর</label>
-      <input type="tel" id="customerPhone"
-        placeholder="01XXXXXXXXX" inputmode="tel" required>
+      <input type="tel" id="customerPhone" placeholder="01XXXXXXXXX" inputmode="tel" required>
     </div>
-
     <div class="field">
       <label for="customerAddress">3. Delivery Address / ডেলিভারি ঠিকানা</label>
-      <textarea id="customerAddress"
-        placeholder="House, road, area, district..." required></textarea>
+      <textarea id="customerAddress" placeholder="House, road, area, district..." required></textarea>
     </div>
-
     <div class="payment-note">
       <strong>Payment / পেমেন্ট:</strong>
       Cash on Delivery. পণ্য হাতে পেয়ে টাকা পরিশোধ করবেন।
     </div>
-
     <button type="submit" class="order-button" id="submitButton">
       CONFIRM MY ORDER · অর্ডার নিশ্চিত করুন
     </button>
-
     <div id="orderMessage" class="message" role="status"></div>
   </form>
 </section>
-
 </main>
 
-<footer>
-  LAGBEI · Premium Bedsheet Collection
-</footer>
+<footer>LAGBEI · Premium Bedsheet Collection</footer>
 </div>
 
 <div class="mobile-bar">
-  <button type="button" id="mobileOrderButton">
-    My Selection & Order · আমার অর্ডার
-  </button>
+  <button type="button" id="mobileOrderButton">My Selection & Order · আমার অর্ডার</button>
 </div>
 
 <script>
-const ORDER_URL =
-"https://script.google.com/macros/s/AKfycbywpTHV2aC3K3-JPBJQsBzf-OmEerxMy9D215bOoTVdCx0zjwATsbFFB546yOG4CrKT/exec";
+// IMPORTANT: This must be the Web App URL of your updated Apps Script deployment.
+const ORDER_URL = "https://script.google.com/macros/s/AKfycbzZDDHaKXvBfkejpX6yB0666ZXzndfCytB7bOPCJ4Ay2B9_zqb6mnrPb1DmSsogOdPFrA/exec";
 
 const PRICE_PER_SET = 1800;
 const DELIVERY_CHARGE = 80;
 
-// Stores the quantity for each selected design.
 const quantities = {};
 
 const checkboxes = document.querySelectorAll(
-  'input[type="checkbox"][value^="Design"]'
+  '#designGrid input[type="checkbox"]'
 );
 
 const selectedProducts = document.getElementById("selectedProducts");
@@ -879,12 +481,11 @@ const setCountElement = document.getElementById("setCount");
 const subtotalElement = document.getElementById("subtotal");
 const deliveryElement = document.getElementById("delivery");
 const totalElement = document.getElementById("total");
-
 const submitButton = document.getElementById("submitButton");
 const orderMessage = document.getElementById("orderMessage");
 
 function money(amount) {
-  return "৳" + amount.toLocaleString("en-IN");
+  return "৳" + Number(amount).toLocaleString("en-IN");
 }
 
 function getSelectedDesigns() {
@@ -892,6 +493,7 @@ function getSelectedDesigns() {
     .filter(box => box.checked)
     .map(box => ({
       name: box.value,
+      number: Number(box.dataset.number),
       image: box.dataset.image,
       quantity: quantities[box.value] || 1
     }));
@@ -900,9 +502,7 @@ function getSelectedDesigns() {
 function changeQuantity(designName, change) {
   const current = quantities[designName] || 1;
   const next = current + change;
-
   if (next < 1) return;
-
   quantities[designName] = next;
   updateSelection();
 }
@@ -911,10 +511,7 @@ function removeDesign(designName) {
   const checkbox = Array.from(checkboxes)
     .find(box => box.value === designName);
 
-  if (checkbox) {
-    checkbox.checked = false;
-  }
-
+  if (checkbox) checkbox.checked = false;
   delete quantities[designName];
   updateSelection();
 }
@@ -930,29 +527,19 @@ function updateSelection() {
   const delivery = numberOfSets > 0 ? DELIVERY_CHARGE : 0;
   const total = subtotal + delivery;
 
-  // Update the design cards.
   document.querySelectorAll(".design-card").forEach(card => {
     const checkbox = card.querySelector("input");
     const isSelected = checkbox.checked;
 
     card.classList.toggle("selected", isSelected);
-
-    const label = card.querySelector(".button-label");
-    const icon = card.querySelector(".select-icon");
-
-    if (isSelected) {
-      label.textContent = "Selected · বাছাই হয়েছে";
-      icon.textContent = "✓";
-    } else {
-      label.textContent = "Select this design";
-      icon.textContent = "+";
-    }
+    card.querySelector(".button-label").textContent =
+      isSelected ? "Selected · বাছাই হয়েছে" : "Select this design";
+    card.querySelector(".select-icon").textContent =
+      isSelected ? "✓" : "+";
   });
 
-  // Rebuild the selected products list.
   selectedProducts.innerHTML = "";
-  emptySelection.style.display =
-    selected.length === 0 ? "block" : "none";
+  emptySelection.style.display = selected.length === 0 ? "block" : "none";
 
   selected.forEach(item => {
     const product = document.createElement("div");
@@ -979,13 +566,10 @@ function updateSelection() {
     minus.type = "button";
     minus.className = "quantity-button";
     minus.textContent = "−";
-    minus.setAttribute("aria-label", "Decrease " + item.name + " quantity");
     minus.disabled = item.quantity <= 1;
     minus.style.opacity = item.quantity <= 1 ? ".4" : "1";
-
-    minus.addEventListener("click", () => {
-      changeQuantity(item.name, -1);
-    });
+    minus.setAttribute("aria-label", "Decrease " + item.name + " quantity");
+    minus.addEventListener("click", () => changeQuantity(item.name, -1));
 
     const quantity = document.createElement("span");
     quantity.className = "quantity-number";
@@ -996,14 +580,9 @@ function updateSelection() {
     plus.className = "quantity-button";
     plus.textContent = "+";
     plus.setAttribute("aria-label", "Increase " + item.name + " quantity");
+    plus.addEventListener("click", () => changeQuantity(item.name, 1));
 
-    plus.addEventListener("click", () => {
-      changeQuantity(item.name, 1);
-    });
-
-    controls.appendChild(minus);
-    controls.appendChild(quantity);
-    controls.appendChild(plus);
+    controls.append(minus, quantity, plus);
 
     const lineTotal = document.createElement("span");
     lineTotal.className = "quantity-total";
@@ -1011,25 +590,16 @@ function updateSelection() {
       item.quantity + " set(s) = " +
       money(item.quantity * PRICE_PER_SET);
 
-    info.appendChild(name);
-    info.appendChild(unitPrice);
-    info.appendChild(controls);
-    info.appendChild(lineTotal);
+    info.append(name, unitPrice, controls, lineTotal);
 
     const remove = document.createElement("button");
     remove.type = "button";
     remove.className = "remove-button";
     remove.textContent = "Remove";
     remove.setAttribute("aria-label", "Remove " + item.name);
+    remove.addEventListener("click", () => removeDesign(item.name));
 
-    remove.addEventListener("click", () => {
-      removeDesign(item.name);
-    });
-
-    product.appendChild(image);
-    product.appendChild(info);
-    product.appendChild(remove);
-
+    product.append(image, info, remove);
     selectedProducts.appendChild(product);
   });
 
@@ -1042,12 +612,10 @@ function updateSelection() {
 checkboxes.forEach(box => {
   box.addEventListener("change", () => {
     if (box.checked) {
-      // A newly selected design starts with one set.
       quantities[box.value] = 1;
     } else {
       delete quantities[box.value];
     }
-
     updateSelection();
   });
 });
@@ -1064,11 +632,7 @@ document.getElementById("mobileOrderButton").addEventListener("click", () => {
 function showMessage(message, type) {
   orderMessage.textContent = message;
   orderMessage.className = "message " + type;
-
-  orderMessage.scrollIntoView({
-    behavior: "smooth",
-    block: "center"
-  });
+  orderMessage.scrollIntoView({behavior:"smooth",block:"center"});
 }
 
 document.getElementById("orderForm").addEventListener("submit", async event => {
@@ -1081,10 +645,8 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
       "Please choose at least one bedsheet design first. / প্রথমে অন্তত একটি ডিজাইন বেছে নিন।",
       "error"
     );
-
     document.getElementById("collection").scrollIntoView({
-      behavior: "smooth",
-      block: "start"
+      behavior:"smooth",block:"start"
     });
     return;
   }
@@ -1101,63 +663,64 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
     return;
   }
 
+  if (!/^01[3-9]\d{8}$/.test(phone)) {
+    showMessage(
+      "Please enter a valid Bangladeshi mobile number. / সঠিক মোবাইল নম্বর লিখুন।",
+      "error"
+    );
+    return;
+  }
+
   const totalSets = selected.reduce(
     (sum, item) => sum + item.quantity, 0
   );
 
   const subtotal = totalSets * PRICE_PER_SET;
-  const delivery = DELIVERY_CHARGE;
+  const delivery = totalSets > 0 ? DELIVERY_CHARGE : 0;
   const total = subtotal + delivery;
 
-  const designNames = selected.map(item => item.name);
-
-  // Each item contains its own design name and quantity.
+  // Explicit design number and quantity for every selected design.
   const designDetails = selected.map(item => ({
     design: item.name,
-    designNumber: parseInt(item.name.match(/\d+/)[0], 10),
+    designNumber: item.number,
     quantity: item.quantity,
     pricePerSet: PRICE_PER_SET,
     lineTotal: item.quantity * PRICE_PER_SET
   }));
-  const orderData = {
-    name: name,
-    phone: phone,
-    address: address,
 
-    // Readable design list.
+  // All eight design quantities, including zero for unselected designs.
+  const designQuantities = {};
+  for (let i = 1; i <= 8; i++) {
+    designQuantities[String(i)] = 0;
+  }
+  selected.forEach(item => {
+    designQuantities[String(item.number)] = item.quantity;
+  });
+
+  const orderData = {
+    name,
+    phone,
+    address,
     design: selected.map(item =>
       item.name + " (" + item.quantity + " sets)"
     ).join(", "),
-
     designName: selected.map(item =>
       item.name + " (" + item.quantity + " sets)"
     ).join(", "),
-
-    // Structured design details.
-    designs: designNames,
-    designDetails: designDetails,
-    designQuantities: Object.fromEntries(
-  selected.map(item => [
-    String(parseInt(item.name.match(/\d+/)[0], 10)),
-    item.quantity
-  ])
-),
-
-    // Total number of sets across all designs.
+    designs: selected.map(item => item.name),
+    designDetails,
+    designQuantities,
     qty: totalSets,
     numberOfSets: totalSets,
-
     pricePerSet: PRICE_PER_SET,
-    subtotal: subtotal,
-    delivery: delivery,
-    total: total,
-
+    subtotal,
+    delivery,
+    total,
     payment: "Cash on delivery"
   };
 
   submitButton.disabled = true;
   submitButton.textContent = "Submitting order...";
-
   orderMessage.className = "message";
   orderMessage.textContent = "";
 
@@ -1165,18 +728,14 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
     const response = await fetch(ORDER_URL, {
       method: "POST",
       redirect: "follow",
-      headers: {
-        "Content-Type": "text/plain;charset=utf-8"
-      },
+      headers: {"Content-Type":"text/plain;charset=utf-8"},
       body: JSON.stringify(orderData)
     });
 
     const result = await response.json();
 
     if (!response.ok || !result.ok || !result.order) {
-      throw new Error(
-        result.message || "Order could not be confirmed."
-      );
+      throw new Error(result.error || result.message || "Order could not be confirmed.");
     }
 
     if (typeof fbq === "function") {
@@ -1203,26 +762,21 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
     );
 
     document.getElementById("orderForm").reset();
-
     checkboxes.forEach(box => {
       box.checked = false;
       delete quantities[box.value];
     });
-
     updateSelection();
 
   } catch (error) {
-    console.error(error);
-
+    console.error("Lagbei order submission error:", error);
     showMessage(
       "We could not confirm your order. Please try again. / অর্ডার সম্পন্ন হয়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
       "error"
     );
-
   } finally {
     submitButton.disabled = false;
-    submitButton.textContent =
-      "CONFIRM MY ORDER · অর্ডার নিশ্চিত করুন";
+    submitButton.textContent = "CONFIRM MY ORDER · অর্ডার নিশ্চিত করুন";
   }
 });
 </script>
