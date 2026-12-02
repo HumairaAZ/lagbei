@@ -1114,11 +1114,11 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
   // Each item contains its own design name and quantity.
   const designDetails = selected.map(item => ({
     design: item.name,
+    designNumber: parseInt(item.name.match(/\d+/)[0], 10),
     quantity: item.quantity,
     pricePerSet: PRICE_PER_SET,
     lineTotal: item.quantity * PRICE_PER_SET
   }));
-
   const orderData = {
     name: name,
     phone: phone,
@@ -1137,8 +1137,11 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
     designs: designNames,
     designDetails: designDetails,
     designQuantities: Object.fromEntries(
-      selected.map(item => [item.name, item.quantity])
-    ),
+  selected.map(item => [
+    String(parseInt(item.name.match(/\d+/)[0], 10)),
+    item.quantity
+  ])
+),
 
     // Total number of sets across all designs.
     qty: totalSets,
