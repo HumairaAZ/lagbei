@@ -30,7 +30,6 @@ src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"/>
   --bg: #21171d;
   --panel: #30212a;
   --panel2: #3b2933;
-  --burgundy: #754052;
   --gold: #d5ad70;
   --gold-light: #ead4ad;
   --text: #f0e4d5;
@@ -167,7 +166,6 @@ header {
   border-radius: 8px;
   background: var(--panel);
   cursor: pointer;
-  transition: border-color .15s, background .15s;
 }
 
 .design-card.selected {
@@ -205,7 +203,6 @@ header {
   color: #291923;
   font-weight: bold;
   font-size: 12px;
-  box-shadow: 0 2px 8px rgba(0,0,0,.3);
 }
 
 .design-card.selected .selected-stamp {
@@ -300,22 +297,22 @@ header {
 
 .selected-products {
   display: grid;
-  gap: 10px;
+  gap: 12px;
 }
 
 .selected-product {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 9px;
+  padding: 10px;
   background: var(--panel2);
   border: 1px solid var(--border);
   border-radius: 6px;
 }
 
 .selected-product img {
-  width: 67px;
-  height: 78px;
+  width: 75px;
+  height: 88px;
   object-fit: cover;
   border-radius: 4px;
   flex-shrink: 0;
@@ -332,11 +329,45 @@ header {
   font-size: 14px;
 }
 
-.selected-product-info span {
+.selected-product-info .unit-price {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 9px;
+}
+
+.quantity-button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--gold-light);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.quantity-number {
+  min-width: 22px;
+  text-align: center;
+  color: var(--text);
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.quantity-total {
   display: block;
   color: var(--gold-light);
   font-size: 13px;
-  margin-top: 3px;
+  margin-top: 5px;
 }
 
 .remove-button {
@@ -501,45 +532,24 @@ footer {
   border-top: 1px solid var(--border);
 }
 
-.mobile-bar {
-  display: none;
-}
+.mobile-bar { display: none; }
 
 @media(max-width: 520px) {
   .page { width: min(100% - 20px, 900px); }
-
   header { padding-top: 23px; }
-
   .steps { gap: 7px; }
-
   .step { font-size: 11px; }
-
   .design-grid { gap: 9px; }
-
   .design-info { padding: 9px; }
-
   .design-name { font-size: 13px; }
-
   .design-price { font-size: 11px; }
-
-  .select-button {
-    padding: 9px 4px;
-    font-size: 12px;
-  }
-
+  .select-button { padding: 9px 4px; font-size: 12px; }
   .selection-section { padding: 13px; }
-
   .selected-product { gap: 9px; }
-
-  .selected-product img {
-    width: 57px;
-    height: 68px;
-  }
-
-  .remove-button {
-    padding: 7px;
-    font-size: 11px;
-  }
+  .selected-product img { width: 58px; height: 70px; }
+  .quantity-controls { gap: 6px; }
+  .quantity-button { width: 30px; height: 30px; }
+  .remove-button { padding: 7px; font-size: 11px; }
 
   .mobile-bar {
     display: block;
@@ -578,7 +588,7 @@ footer {
 <section class="intro">
   <h1>Premium Bedsheet Collection</h1>
   <p>আপনার পছন্দের বেডশিট ডিজাইন বেছে নিন।</p>
-  <p>Choose the designs you want to order.</p>
+  <p>Choose your favourite designs and the number of sets you need.</p>
   <div class="price-pill">৳1,800 · প্রতি সেট / Per Set</div>
 </section>
 
@@ -590,8 +600,8 @@ footer {
       পছন্দের ডিজাইন বাছাই করুন।
     </div>
     <div class="step">
-      <strong>2. Review</strong>
-      আপনার বাছাই করা ডিজাইন দেখুন।
+      <strong>2. Set quantity</strong>
+      প্রতিটি ডিজাইনের সেটের সংখ্যা ঠিক করুন।
     </div>
     <div class="step">
       <strong>3. Order</strong>
@@ -603,9 +613,9 @@ footer {
 <section id="collection">
   <h2 class="section-heading">Choose Your Bedsheets</h2>
   <p class="section-subtitle">
-    একটি বা একাধিক ডিজাইন বেছে নিতে পারেন। প্রতিটি ডিজাইন = ১ সেট।
+    একটি বা একাধিক ডিজাইন বেছে নিন। একই ডিজাইনের একাধিক সেটও নিতে পারবেন।
     <br>
-    Select one or more. Each selected design counts as one set.
+    Select different designs or multiple sets of the same design.
   </p>
 
   <div class="design-grid" id="designGrid">
@@ -760,9 +770,9 @@ footer {
 <section class="selection-section" id="mySelection">
   <h2 class="selection-heading">Your Selected Bedsheets</h2>
   <p class="selection-hint">
-    এখানে আপনার বাছাই করা সব ডিজাইন দেখতে পাবেন।
+    এখানে আপনার বাছাই করা ডিজাইন ও সেটের সংখ্যা দেখতে পাবেন।
     <br>
-    All the designs you choose will appear here.
+    See your selected designs and change the quantity using + or −.
   </p>
 
   <div id="emptySelection" class="empty-selection">
@@ -775,7 +785,7 @@ footer {
 
   <div class="bill">
     <div class="bill-row">
-      <span>Number of sets / মোট সেট</span>
+      <span>Total number of sets / মোট সেট</span>
       <strong id="setCount">0</strong>
     </div>
 
@@ -805,35 +815,22 @@ footer {
   </p>
 
   <form id="orderForm">
-
     <div class="field">
       <label for="customerName">1. Your Name / আপনার নাম</label>
-      <input
-        type="text"
-        id="customerName"
-        placeholder="Write your full name"
-        required
-      >
+      <input type="text" id="customerName"
+        placeholder="Write your full name" required>
     </div>
 
     <div class="field">
       <label for="customerPhone">2. Phone Number / মোবাইল নম্বর</label>
-      <input
-        type="tel"
-        id="customerPhone"
-        placeholder="01XXXXXXXXX"
-        inputmode="tel"
-        required
-      >
+      <input type="tel" id="customerPhone"
+        placeholder="01XXXXXXXXX" inputmode="tel" required>
     </div>
 
     <div class="field">
       <label for="customerAddress">3. Delivery Address / ডেলিভারি ঠিকানা</label>
-      <textarea
-        id="customerAddress"
-        placeholder="House, road, area, district..."
-        required
-      ></textarea>
+      <textarea id="customerAddress"
+        placeholder="House, road, area, district..." required></textarea>
     </div>
 
     <div class="payment-note">
@@ -854,7 +851,6 @@ footer {
 <footer>
   LAGBEI · Premium Bedsheet Collection
 </footer>
-
 </div>
 
 <div class="mobile-bar">
@@ -870,13 +866,16 @@ const ORDER_URL =
 const PRICE_PER_SET = 1800;
 const DELIVERY_CHARGE = 80;
 
+// Stores the quantity for each selected design.
+const quantities = {};
+
 const checkboxes = document.querySelectorAll(
   'input[type="checkbox"][value^="Design"]'
 );
 
 const selectedProducts = document.getElementById("selectedProducts");
 const emptySelection = document.getElementById("emptySelection");
-const setCount = document.getElementById("setCount");
+const setCountElement = document.getElementById("setCount");
 const subtotalElement = document.getElementById("subtotal");
 const deliveryElement = document.getElementById("delivery");
 const totalElement = document.getElementById("total");
@@ -893,19 +892,45 @@ function getSelectedDesigns() {
     .filter(box => box.checked)
     .map(box => ({
       name: box.value,
-      image: box.dataset.image
+      image: box.dataset.image,
+      quantity: quantities[box.value] || 1
     }));
+}
+
+function changeQuantity(designName, change) {
+  const current = quantities[designName] || 1;
+  const next = current + change;
+
+  if (next < 1) return;
+
+  quantities[designName] = next;
+  updateSelection();
+}
+
+function removeDesign(designName) {
+  const checkbox = Array.from(checkboxes)
+    .find(box => box.value === designName);
+
+  if (checkbox) {
+    checkbox.checked = false;
+  }
+
+  delete quantities[designName];
+  updateSelection();
 }
 
 function updateSelection() {
   const selected = getSelectedDesigns();
-  const count = selected.length;
 
-  const subtotal = count * PRICE_PER_SET;
-  const delivery = count > 0 ? DELIVERY_CHARGE : 0;
+  const numberOfSets = selected.reduce(
+    (sum, item) => sum + item.quantity, 0
+  );
+
+  const subtotal = numberOfSets * PRICE_PER_SET;
+  const delivery = numberOfSets > 0 ? DELIVERY_CHARGE : 0;
   const total = subtotal + delivery;
 
-  // Update selected appearance on product cards.
+  // Update the design cards.
   document.querySelectorAll(".design-card").forEach(card => {
     const checkbox = card.querySelector("input");
     const isSelected = checkbox.checked;
@@ -924,10 +949,10 @@ function updateSelection() {
     }
   });
 
-  // Display the actual images of all selected designs.
+  // Rebuild the selected products list.
   selectedProducts.innerHTML = "";
-
-  emptySelection.style.display = count === 0 ? "block" : "none";
+  emptySelection.style.display =
+    selected.length === 0 ? "block" : "none";
 
   selected.forEach(item => {
     const product = document.createElement("div");
@@ -943,11 +968,53 @@ function updateSelection() {
     const name = document.createElement("strong");
     name.textContent = item.name;
 
-    const price = document.createElement("span");
-    price.textContent = "1 set · " + money(PRICE_PER_SET);
+    const unitPrice = document.createElement("span");
+    unitPrice.className = "unit-price";
+    unitPrice.textContent = "Price per set: " + money(PRICE_PER_SET);
+
+    const controls = document.createElement("div");
+    controls.className = "quantity-controls";
+
+    const minus = document.createElement("button");
+    minus.type = "button";
+    minus.className = "quantity-button";
+    minus.textContent = "−";
+    minus.setAttribute("aria-label", "Decrease " + item.name + " quantity");
+    minus.disabled = item.quantity <= 1;
+    minus.style.opacity = item.quantity <= 1 ? ".4" : "1";
+
+    minus.addEventListener("click", () => {
+      changeQuantity(item.name, -1);
+    });
+
+    const quantity = document.createElement("span");
+    quantity.className = "quantity-number";
+    quantity.textContent = item.quantity;
+
+    const plus = document.createElement("button");
+    plus.type = "button";
+    plus.className = "quantity-button";
+    plus.textContent = "+";
+    plus.setAttribute("aria-label", "Increase " + item.name + " quantity");
+
+    plus.addEventListener("click", () => {
+      changeQuantity(item.name, 1);
+    });
+
+    controls.appendChild(minus);
+    controls.appendChild(quantity);
+    controls.appendChild(plus);
+
+    const lineTotal = document.createElement("span");
+    lineTotal.className = "quantity-total";
+    lineTotal.textContent =
+      item.quantity + " set(s) = " +
+      money(item.quantity * PRICE_PER_SET);
 
     info.appendChild(name);
-    info.appendChild(price);
+    info.appendChild(unitPrice);
+    info.appendChild(controls);
+    info.appendChild(lineTotal);
 
     const remove = document.createElement("button");
     remove.type = "button";
@@ -956,13 +1023,7 @@ function updateSelection() {
     remove.setAttribute("aria-label", "Remove " + item.name);
 
     remove.addEventListener("click", () => {
-      const checkbox = Array.from(checkboxes)
-        .find(box => box.value === item.name);
-
-      if (checkbox) {
-        checkbox.checked = false;
-        updateSelection();
-      }
+      removeDesign(item.name);
     });
 
     product.appendChild(image);
@@ -972,14 +1033,23 @@ function updateSelection() {
     selectedProducts.appendChild(product);
   });
 
-  setCount.textContent = count;
+  setCountElement.textContent = numberOfSets;
   subtotalElement.textContent = money(subtotal);
   deliveryElement.textContent = money(delivery);
   totalElement.textContent = money(total);
 }
 
 checkboxes.forEach(box => {
-  box.addEventListener("change", updateSelection);
+  box.addEventListener("change", () => {
+    if (box.checked) {
+      // A newly selected design starts with one set.
+      quantities[box.value] = 1;
+    } else {
+      delete quantities[box.value];
+    }
+
+    updateSelection();
+  });
 });
 
 updateSelection();
@@ -994,6 +1064,7 @@ document.getElementById("mobileOrderButton").addEventListener("click", () => {
 function showMessage(message, type) {
   orderMessage.textContent = message;
   orderMessage.className = "message " + type;
+
   orderMessage.scrollIntoView({
     behavior: "smooth",
     block: "center"
@@ -1030,31 +1101,54 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
     return;
   }
 
-  const numberOfSets = selected.length;
-  const selectedNames = selected.map(item => item.name);
+  const totalSets = selected.reduce(
+    (sum, item) => sum + item.quantity, 0
+  );
 
-  const subtotal = numberOfSets * PRICE_PER_SET;
+  const subtotal = totalSets * PRICE_PER_SET;
   const delivery = DELIVERY_CHARGE;
   const total = subtotal + delivery;
+
+  const designNames = selected.map(item => item.name);
+
+  // Each item contains its own design name and quantity.
+  const designDetails = selected.map(item => ({
+    design: item.name,
+    quantity: item.quantity,
+    pricePerSet: PRICE_PER_SET,
+    lineTotal: item.quantity * PRICE_PER_SET
+  }));
 
   const orderData = {
     name: name,
     phone: phone,
     address: address,
 
-    // Design details for the Google Sheet.
-    design: selectedNames.join(", "),
-    designName: selectedNames.join(", "),
-    designs: selectedNames,
+    // Readable design list.
+    design: selected.map(item =>
+      item.name + " (" + item.quantity + " sets)"
+    ).join(", "),
 
-    // One selected design automatically equals one set.
-    qty: numberOfSets,
-    numberOfSets: numberOfSets,
+    designName: selected.map(item =>
+      item.name + " (" + item.quantity + " sets)"
+    ).join(", "),
+
+    // Structured design details.
+    designs: designNames,
+    designDetails: designDetails,
+    designQuantities: Object.fromEntries(
+      selected.map(item => [item.name, item.quantity])
+    ),
+
+    // Total number of sets across all designs.
+    qty: totalSets,
+    numberOfSets: totalSets,
 
     pricePerSet: PRICE_PER_SET,
     subtotal: subtotal,
     delivery: delivery,
     total: total,
+
     payment: "Cash on delivery"
   };
 
@@ -1086,17 +1180,21 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
       fbq("track", "Lead", {
         content_name: "Lagbei Bedsheet Order",
         content_type: "product",
-        num_items: numberOfSets,
+        num_items: totalSets,
         value: total,
         currency: "BDT"
       });
     }
 
+    const orderDescription = selected.map(item =>
+      item.name + " × " + item.quantity
+    ).join(", ");
+
     showMessage(
       "ORDER CONFIRMED! Order number: " + result.order +
-      ". Designs: " + selectedNames.join(", ") +
-      ". Sets: " + numberOfSets +
-      ". Total: " + money(total) +
+      ". Your designs: " + orderDescription +
+      ". Total sets: " + totalSets +
+      ". Total payment: " + money(total) +
       ". We will contact you soon. ধন্যবাদ!",
       "success"
     );
@@ -1105,6 +1203,7 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
 
     checkboxes.forEach(box => {
       box.checked = false;
+      delete quantities[box.value];
     });
 
     updateSelection();
