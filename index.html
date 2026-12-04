@@ -37,76 +37,99 @@ src="https://www.facebook.com/tr?id=1835269437687172&ev=PageView&noscript=1"/>
   --border:#654653;
   --danger:#e6a49b;
 }
+
 * {box-sizing:border-box;margin:0;padding:0}
 html {scroll-behavior:smooth}
+
 body {
   background:var(--bg);
   color:var(--text);
   font-family:Arial,Helvetica,sans-serif;
   line-height:1.55;
 }
+
 button,input,textarea {font:inherit}
 .page {width:min(100% - 28px,900px);margin:auto}
+
 header {
   text-align:center;padding:28px 10px 23px;
   border-bottom:1px solid var(--border);
 }
+
 .brand {
   color:var(--gold);font-family:Georgia,serif;
   font-size:clamp(38px,8vw,55px);
   letter-spacing:5px;font-weight:normal;
 }
+
 .tagline {color:var(--muted);font-size:12px;letter-spacing:2px}
+
 .intro {text-align:center;padding:28px 8px 22px}
+
 .intro h1 {
   color:var(--gold-light);font-family:Georgia,serif;
-  font-size:clamp(24px,5vw,34px);font-weight:normal;line-height:1.3;
+  font-size:clamp(24px,5vw,34px);
+  font-weight:normal;line-height:1.3;
 }
+
 .intro p {color:var(--muted);font-size:14px;margin-top:8px}
+
 .price-pill {
   display:inline-block;margin-top:15px;padding:9px 17px;
   border:1px solid var(--gold);border-radius:4px;
   color:var(--gold-light);font-weight:bold;font-size:15px;
 }
+
 .how-to {
   margin:10px 0 24px;padding:15px;background:var(--panel);
   border:1px solid var(--border);border-radius:7px;
 }
+
 .how-to-title {color:var(--gold-light);font-weight:bold;margin-bottom:9px}
+
 .steps {display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .step {color:var(--muted);font-size:12px}
 .step strong {display:block;color:var(--gold);font-size:14px;margin-bottom:3px}
+
 .section-heading {
   color:var(--gold-light);font-family:Georgia,serif;
   font-size:25px;font-weight:normal;margin-bottom:4px;
 }
+
 .section-subtitle {color:var(--muted);font-size:13px;margin-bottom:16px}
+
 .design-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+
 .design-card {
   position:relative;display:block;overflow:hidden;
   border:2px solid var(--border);border-radius:8px;
   background:var(--panel);cursor:pointer;
 }
+
 .design-card.selected {border-color:var(--gold);background:var(--panel2)}
-.design-card input {
-  position:absolute;opacity:0;width:1px;height:1px;
-}
+.design-card input {position:absolute;opacity:0;width:1px;height:1px}
 .image-wrap {position:relative;background:#49343e}
+
 .design-image {
   width:100%;aspect-ratio:4/5;display:block;object-fit:cover;
 }
+
 .selected-stamp {
   display:none;position:absolute;top:10px;left:10px;
   padding:7px 10px;border-radius:4px;
   background:var(--gold);color:#291923;font-weight:bold;font-size:12px;
 }
+
 .design-card.selected .selected-stamp {display:block}
 .design-info {padding:12px}
+
 .design-title-row {
   display:flex;justify-content:space-between;align-items:center;gap:8px;
 }
+
 .design-name {color:var(--text);font-size:15px;font-weight:bold}
 .design-price {color:var(--gold-light);font-size:13px;white-space:nowrap}
+
 .select-button {
   display:flex;justify-content:center;align-items:center;gap:7px;
   width:100%;margin-top:11px;padding:10px 8px;
@@ -114,109 +137,329 @@ header {
   color:var(--gold-light);background:transparent;
   font-size:13px;font-weight:bold;
 }
+
 .design-card.selected .select-button {background:var(--gold);color:#291923}
+
 .select-icon {
   display:inline-flex;justify-content:center;align-items:center;
   width:19px;height:19px;border:1px solid currentColor;
   border-radius:50%;font-size:12px;
 }
+
 .selection-section {
   margin-top:28px;padding:18px;border:2px solid var(--gold);
   border-radius:8px;background:var(--panel);scroll-margin-top:15px;
 }
+
 .selection-heading {
   color:var(--gold-light);font-family:Georgia,serif;
   font-size:23px;font-weight:normal;
 }
+
 .selection-hint {color:var(--muted);font-size:13px;margin:4px 0 15px}
+
 .empty-selection {
   padding:20px 10px;text-align:center;
   border:1px dashed var(--border);border-radius:6px;
   color:var(--muted);font-size:14px;
 }
+
 .selected-products {display:grid;gap:12px}
+
 .selected-product {
   display:flex;align-items:center;gap:12px;padding:10px;
   background:var(--panel2);border:1px solid var(--border);border-radius:6px;
 }
+
 .selected-product img {
   width:75px;height:88px;object-fit:cover;border-radius:4px;flex-shrink:0;
 }
+
 .selected-product-info {flex:1;min-width:0}
 .selected-product-info strong {display:block;color:var(--text);font-size:14px}
 .unit-price {display:block;color:var(--muted);font-size:12px;margin-top:2px}
 .quantity-controls {display:flex;align-items:center;gap:9px;margin-top:9px}
+
 .quantity-button {
   width:32px;height:32px;border:1px solid var(--gold);
   border-radius:5px;background:transparent;color:var(--gold-light);
   font-size:20px;line-height:1;cursor:pointer;
 }
+
 .quantity-number {
   min-width:22px;text-align:center;color:var(--text);
   font-weight:bold;font-size:16px;
 }
+
 .quantity-total {display:block;color:var(--gold-light);font-size:13px;margin-top:5px}
+
 .remove-button {
   padding:8px 10px;border:1px solid var(--danger);
   border-radius:4px;background:transparent;color:var(--danger);
   font-size:12px;cursor:pointer;flex-shrink:0;
 }
+
 .bill {margin-top:17px;padding-top:13px;border-top:1px solid var(--border)}
+
 .bill-row {
   display:flex;justify-content:space-between;gap:10px;
   padding:6px 0;color:var(--muted);font-size:14px;
 }
+
 .bill-row strong {color:var(--text);text-align:right}
 .bill-total {margin-top:8px;padding-top:13px;border-top:1px solid var(--border);font-size:17px}
 .bill-total strong {color:var(--gold);font-size:22px}
+
 .form-section {margin:30px 0 45px;scroll-margin-top:15px}
+
 .form-section h2 {
   color:var(--gold-light);font-family:Georgia,serif;
   font-weight:normal;font-size:26px;
 }
+
 .form-intro {color:var(--muted);font-size:13px;margin:4px 0 18px}
 .field {margin-bottom:16px}
+
 .field label {
   display:block;color:var(--text);font-size:14px;
   font-weight:bold;margin-bottom:7px;
 }
+
 .field input,.field textarea {
   width:100%;padding:14px;border:1px solid var(--border);
   border-radius:5px;background:var(--panel);color:var(--text);
   font-size:15px;outline:none;
 }
+
 .field input:focus,.field textarea:focus {border-color:var(--gold)}
 .field input::placeholder,.field textarea::placeholder {color:#a9949c}
 .field textarea {min-height:90px;resize:vertical}
+
 .payment-note {
   padding:13px;margin:18px 0;background:var(--panel);
   border:1px solid var(--border);border-radius:5px;
   color:var(--muted);font-size:13px;
 }
+
 .payment-note strong {color:var(--gold-light)}
+
 .order-button {
   width:100%;padding:16px;border:none;border-radius:5px;
   background:var(--gold);color:#291923;font-weight:bold;font-size:16px;
   cursor:pointer;
 }
+
 .order-button:disabled {opacity:.6;cursor:wait}
+
 .message {
   display:none;margin-top:16px;padding:15px;border-radius:5px;
   font-size:14px;overflow-wrap:anywhere;
 }
-.message.success {
-  display:block;background:var(--panel2);
-  border:1px solid var(--gold);color:var(--gold-light);
-}
+
 .message.error {
   display:block;background:#40252b;
   border:1px solid var(--danger);color:var(--danger);
 }
+
 footer {
   padding:23px 10px 35px;text-align:center;
   color:var(--muted);font-size:12px;border-top:1px solid var(--border);
 }
+
 .mobile-bar {display:none}
+
+/* FULL-SCREEN ORDER CONFIRMATION */
+.confirmation-screen {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  width:100%;
+  height:100%;
+  height:100dvh;
+  overflow-y:auto;
+  background:
+    radial-gradient(ellipse at 50% 0%, #59404a 0%, #291923 48%, #21171d 100%);
+  padding:24px 16px;
+  align-items:center;
+  justify-content:center;
+}
+
+.confirmation-screen.active {
+  display:flex;
+  animation:confirmationFade .35s ease-out;
+}
+
+@keyframes confirmationFade {
+  from {opacity:0}
+  to {opacity:1}
+}
+
+.confirmation-content {
+  width:100%;
+  max-width:560px;
+  margin:auto;
+  text-align:center;
+  padding:34px 25px;
+  border:1px solid rgba(213,173,112,.65);
+  border-radius:14px;
+  background:rgba(48,33,42,.96);
+  box-shadow:0 20px 80px rgba(0,0,0,.45);
+}
+
+.confirmation-check {
+  width:92px;
+  height:92px;
+  margin:0 auto 20px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border-radius:50%;
+  background:var(--gold);
+  color:#291923;
+  font-size:54px;
+  font-weight:bold;
+  box-shadow:0 0 0 10px rgba(213,173,112,.12);
+}
+
+.confirmation-bangla {
+  color:var(--gold-light);
+  font-size:clamp(23px,5vw,32px);
+  font-weight:bold;
+  line-height:1.4;
+  margin-bottom:8px;
+}
+
+.confirmation-title {
+  color:var(--gold);
+  font-family:Georgia,serif;
+  font-size:clamp(29px,7vw,44px);
+  letter-spacing:2px;
+  line-height:1.2;
+  margin-bottom:12px;
+}
+
+.confirmation-subtitle {
+  color:var(--muted);
+  font-size:15px;
+  margin-bottom:25px;
+}
+
+.confirmation-order-label {
+  color:var(--muted);
+  font-size:13px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:7px;
+}
+
+.confirmation-order-number {
+  display:block;
+  color:var(--gold);
+  font-family:Georgia,serif;
+  font-size:clamp(30px,8vw,43px);
+  font-weight:bold;
+  letter-spacing:2px;
+  padding:12px 10px;
+  margin-bottom:23px;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  overflow-wrap:anywhere;
+}
+
+.confirmation-details {
+  text-align:left;
+  background:#241820;
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:18px;
+  margin-bottom:20px;
+}
+
+.confirmation-details-heading {
+  color:var(--gold-light);
+  font-size:16px;
+  font-weight:bold;
+  margin-bottom:13px;
+}
+
+.confirmation-design-list {
+  display:grid;
+  gap:9px;
+  margin-bottom:15px;
+}
+
+.confirmation-design-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  color:var(--text);
+  font-size:14px;
+  padding-bottom:8px;
+  border-bottom:1px solid rgba(101,70,83,.55);
+}
+
+.confirmation-design-row strong {
+  color:var(--gold-light);
+  white-space:nowrap;
+}
+
+.confirmation-total-row {
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  color:var(--muted);
+  font-size:14px;
+  padding:5px 0;
+}
+
+.confirmation-total-row.final {
+  border-top:1px solid var(--border);
+  margin-top:9px;
+  padding-top:13px;
+  color:var(--gold-light);
+  font-weight:bold;
+  font-size:17px;
+}
+
+.confirmation-total-row.final strong {
+  color:var(--gold);
+  font-size:23px;
+}
+
+.confirmation-contact {
+  color:var(--muted);
+  font-size:13px;
+  margin:17px 0 22px;
+  line-height:1.7;
+}
+
+.confirmation-back-button {
+  width:100%;
+  border:0;
+  border-radius:6px;
+  padding:17px 15px;
+  background:var(--gold);
+  color:#291923;
+  font-weight:bold;
+  font-size:16px;
+  cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+
+.confirmation-back-button:hover {
+  background:var(--gold-light);
+  transform:translateY(-1px);
+}
+
+.confirmation-thanks {
+  color:var(--gold-light);
+  font-family:Georgia,serif;
+  font-size:19px;
+  margin-top:20px;
+}
+
 @media(max-width:520px) {
   .page {width:min(100% - 20px,900px)}
   header {padding-top:23px}
@@ -233,14 +476,36 @@ footer {
   .quantity-controls {gap:6px}
   .quantity-button {width:30px;height:30px}
   .remove-button {padding:7px;font-size:11px}
+
   .mobile-bar {
     display:block;position:sticky;bottom:0;z-index:10;padding:10px;
     background:rgba(33,23,29,.97);border-top:1px solid var(--border);
   }
+
   .mobile-bar button {
     width:100%;border:none;border-radius:5px;padding:13px;
     background:var(--gold);color:#291923;font-weight:bold;font-size:15px;
   }
+
+  .confirmation-screen {
+    padding:12px;
+    align-items:flex-start;
+  }
+
+  .confirmation-content {
+    padding:27px 17px;
+    margin:auto 0;
+  }
+
+  .confirmation-check {
+    width:76px;
+    height:76px;
+    font-size:44px;
+    margin-bottom:17px;
+  }
+
+  .confirmation-details {padding:14px}
+  .confirmation-design-row {font-size:13px}
 }
 </style>
 </head>
@@ -462,8 +727,87 @@ footer {
   <button type="button" id="mobileOrderButton">My Selection & Order · আমার অর্ডার</button>
 </div>
 
+<!-- FULL-SCREEN SUCCESS SCREEN -->
+<div
+  class="confirmation-screen"
+  id="confirmationScreen"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="confirmationTitle"
+>
+  <div class="confirmation-content">
+
+    <div class="confirmation-check">✓</div>
+
+    <div class="confirmation-bangla">
+      অর্ডার সফলভাবে সম্পন্ন হয়েছে!
+    </div>
+
+    <h1 class="confirmation-title" id="confirmationTitle">
+      ORDER CONFIRMED
+    </h1>
+
+    <p class="confirmation-subtitle">
+      Thank you for shopping with Lagbei.
+      <br>আপনার অর্ডারটি আমরা পেয়েছি।
+    </p>
+
+    <div class="confirmation-order-label">Your Order Number</div>
+    <div class="confirmation-order-number" id="confirmationOrderNumber">
+      LB-0000
+    </div>
+
+    <div class="confirmation-details">
+      <div class="confirmation-details-heading">
+        Your Order Summary / আপনার অর্ডারের বিবরণ
+      </div>
+
+      <div class="confirmation-design-list" id="confirmationDesignList"></div>
+
+      <div class="confirmation-total-row">
+        <span>Total sets / মোট সেট</span>
+        <strong id="confirmationSetCount">0</strong>
+      </div>
+
+      <div class="confirmation-total-row">
+        <span>Product price / পণ্যের মূল্য</span>
+        <strong id="confirmationSubtotal">৳0</strong>
+      </div>
+
+      <div class="confirmation-total-row">
+        <span>Delivery charge / ডেলিভারি</span>
+        <strong id="confirmationDelivery">৳0</strong>
+      </div>
+
+      <div class="confirmation-total-row final">
+        <span>Total to pay / সর্বমোট</span>
+        <strong id="confirmationTotal">৳0</strong>
+      </div>
+    </div>
+
+    <p class="confirmation-contact">
+      We will contact you on your provided phone number to confirm delivery.
+      <br>
+      ডেলিভারি নিশ্চিত করতে আমরা আপনার দেওয়া ফোন নম্বরে যোগাযোগ করব।
+      <br><br>
+      Payment method: Cash on Delivery
+    </p>
+
+    <button
+      type="button"
+      class="confirmation-back-button"
+      id="backToShopButton"
+    >
+      CONTINUE SHOPPING · শপে ফিরে যান
+    </button>
+
+    <div class="confirmation-thanks">Thank you for choosing LAGBEI ♥</div>
+
+  </div>
+</div>
+
 <script>
-// IMPORTANT: This must be the Web App URL of your updated Apps Script deployment.
+// This must match your current Apps Script Web App deployment URL.
 const ORDER_URL = "https://script.google.com/macros/s/AKfycbywpTHV2aC3K3-JPBJQsBzf-OmEerxMy9D215bOoTVdCx0zjwATsbFFB546yOG4CrKT/exec";
 
 const PRICE_PER_SET = 1800;
@@ -635,6 +979,52 @@ function showMessage(message, type) {
   orderMessage.scrollIntoView({behavior:"smooth",block:"center"});
 }
 
+/* BUILD AND DISPLAY THE FULL-SCREEN CONFIRMATION */
+function showOrderConfirmation(orderNumber, selected, totalSets, subtotal, delivery, total) {
+  const confirmationScreen = document.getElementById("confirmationScreen");
+  const designList = document.getElementById("confirmationDesignList");
+
+  document.getElementById("confirmationOrderNumber").textContent = orderNumber;
+  document.getElementById("confirmationSetCount").textContent = totalSets;
+  document.getElementById("confirmationSubtotal").textContent = money(subtotal);
+  document.getElementById("confirmationDelivery").textContent = money(delivery);
+  document.getElementById("confirmationTotal").textContent = money(total);
+
+  designList.innerHTML = "";
+
+  selected.forEach(item => {
+    const row = document.createElement("div");
+    row.className = "confirmation-design-row";
+
+    const designName = document.createElement("span");
+    designName.textContent = item.name;
+
+    const designQuantity = document.createElement("strong");
+    designQuantity.textContent =
+      item.quantity + " set(s) · " +
+      money(item.quantity * PRICE_PER_SET);
+
+    row.append(designName, designQuantity);
+    designList.appendChild(row);
+  });
+
+  confirmationScreen.classList.add("active");
+  document.body.style.overflow = "hidden";
+
+  // Start the confirmation screen at the top on every device.
+  confirmationScreen.scrollTop = 0;
+  document.querySelector(".confirmation-content").scrollIntoView({
+    behavior:"instant",
+    block:"start"
+  });
+}
+
+document.getElementById("backToShopButton").addEventListener("click", () => {
+  document.getElementById("confirmationScreen").classList.remove("active");
+  document.body.style.overflow = "";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+
 document.getElementById("orderForm").addEventListener("submit", async event => {
   event.preventDefault();
 
@@ -679,7 +1069,6 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
   const delivery = totalSets > 0 ? DELIVERY_CHARGE : 0;
   const total = subtotal + delivery;
 
-  // Explicit design number and quantity for every selected design.
   const designDetails = selected.map(item => ({
     design: item.name,
     designNumber: item.number,
@@ -688,11 +1077,11 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
     lineTotal: item.quantity * PRICE_PER_SET
   }));
 
-  // All eight design quantities, including zero for unselected designs.
   const designQuantities = {};
   for (let i = 1; i <= 8; i++) {
     designQuantities[String(i)] = 0;
   }
+
   selected.forEach(item => {
     designQuantities[String(item.number)] = item.quantity;
   });
@@ -748,32 +1137,34 @@ document.getElementById("orderForm").addEventListener("submit", async event => {
       });
     }
 
-    const orderDescription = selected.map(item =>
-      item.name + " × " + item.quantity
-    ).join(", ");
-
-    showMessage(
-      "ORDER CONFIRMED! Order number: " + result.order +
-      ". Your designs: " + orderDescription +
-      ". Total sets: " + totalSets +
-      ". Total payment: " + money(total) +
-      ". We will contact you soon. ধন্যবাদ!",
-      "success"
-    );
-
+    // Clear the form and selection only after the order is confirmed.
     document.getElementById("orderForm").reset();
+
     checkboxes.forEach(box => {
       box.checked = false;
       delete quantities[box.value];
     });
+
     updateSelection();
+
+    // Show the full-screen confirmation with the submitted order details.
+    showOrderConfirmation(
+      result.order,
+      selected,
+      totalSets,
+      subtotal,
+      delivery,
+      total
+    );
 
   } catch (error) {
     console.error("Lagbei order submission error:", error);
+
     showMessage(
       "We could not confirm your order. Please try again. / অর্ডার সম্পন্ন হয়নি। অনুগ্রহ করে আবার চেষ্টা করুন।",
       "error"
     );
+
   } finally {
     submitButton.disabled = false;
     submitButton.textContent = "CONFIRM MY ORDER · অর্ডার নিশ্চিত করুন";
